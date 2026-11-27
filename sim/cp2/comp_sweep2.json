@@ -1,0 +1,1082 @@
+[
+ {
+  "corner": "tt",
+  "vctrl": 0.6,
+  "dc_gain_dB": 80.84016,
+  "fc_MHz": 0.5314898,
+  "pm_deg": 44.08879999999999,
+  "CPB": 40,
+  "RZ": 7.5,
+  "CVR": 2
+ },
+ {
+  "corner": "tt",
+  "vctrl": 0.9,
+  "dc_gain_dB": 79.29978,
+  "fc_MHz": 3.960797,
+  "pm_deg": 68.9853,
+  "CPB": 40,
+  "RZ": 7.5,
+  "CVR": 2
+ },
+ {
+  "corner": "tt",
+  "vctrl": 1.2,
+  "dc_gain_dB": 49.23937,
+  "fc_MHz": 1.471315,
+  "pm_deg": 79.0374,
+  "CPB": 40,
+  "RZ": 7.5,
+  "CVR": 2
+ },
+ {
+  "corner": "ss",
+  "vctrl": 0.6,
+  "dc_gain_dB": 74.14216,
+  "fc_MHz": 0.4962057,
+  "pm_deg": 42.779799999999994,
+  "CPB": 40,
+  "RZ": 7.5,
+  "CVR": 2
+ },
+ {
+  "corner": "ss",
+  "vctrl": 0.9,
+  "dc_gain_dB": 60.38022,
+  "fc_MHz": 1.710085,
+  "pm_deg": 74.9116,
+  "CPB": 40,
+  "RZ": 7.5,
+  "CVR": 2
+ },
+ {
+  "corner": "ss",
+  "vctrl": 1.2,
+  "dc_gain_dB": 41.85548,
+  "fc_MHz": 0.8473589,
+  "pm_deg": 80.88998,
+  "CPB": 40,
+  "RZ": 7.5,
+  "CVR": 2
+ },
+ {
+  "corner": "ff",
+  "vctrl": 0.6,
+  "dc_gain_dB": 81.62126,
+  "fc_MHz": 0.45718909999999996,
+  "pm_deg": 40.12649999999999,
+  "CPB": 40,
+  "RZ": 7.5,
+  "CVR": 2
+ },
+ {
+  "corner": "ff",
+  "vctrl": 0.9,
+  "dc_gain_dB": 82.64833,
+  "fc_MHz": 6.284473,
+  "pm_deg": 63.9494,
+  "CPB": 40,
+  "RZ": 7.5,
+  "CVR": 2
+ },
+ {
+  "corner": "ff",
+  "vctrl": 1.2,
+  "dc_gain_dB": 72.92885,
+  "fc_MHz": 6.716186,
+  "pm_deg": 65.1585,
+  "CPB": 40,
+  "RZ": 7.5,
+  "CVR": 2
+ },
+ {
+  "corner": "tt",
+  "vctrl": 0.6,
+  "dc_gain_dB": 80.78407,
+  "fc_MHz": 0.4106448,
+  "pm_deg": 37.1687,
+  "CPB": 40,
+  "RZ": 7.5,
+  "CVR": 3
+ },
+ {
+  "corner": "tt",
+  "vctrl": 0.9,
+  "dc_gain_dB": 79.13839,
+  "fc_MHz": 2.670142,
+  "pm_deg": 70.2027,
+  "CPB": 40,
+  "RZ": 7.5,
+  "CVR": 3
+ },
+ {
+  "corner": "tt",
+  "vctrl": 1.2,
+  "dc_gain_dB": 49.15753,
+  "fc_MHz": 1.017221,
+  "pm_deg": 77.6654,
+  "CPB": 40,
+  "RZ": 7.5,
+  "CVR": 3
+ },
+ {
+  "corner": "ss",
+  "vctrl": 0.6,
+  "dc_gain_dB": 74.11011,
+  "fc_MHz": 0.38532859999999997,
+  "pm_deg": 36.02000000000001,
+  "CPB": 40,
+  "RZ": 7.5,
+  "CVR": 3
+ },
+ {
+  "corner": "ss",
+  "vctrl": 0.9,
+  "dc_gain_dB": 60.03138,
+  "fc_MHz": 1.183173,
+  "pm_deg": 72.7388,
+  "CPB": 40,
+  "RZ": 7.5,
+  "CVR": 3
+ },
+ {
+  "corner": "ss",
+  "vctrl": 1.2,
+  "dc_gain_dB": 41.78647,
+  "fc_MHz": 0.5930738000000001,
+  "pm_deg": 80.23396,
+  "CPB": 40,
+  "RZ": 7.5,
+  "CVR": 3
+ },
+ {
+  "corner": "ff",
+  "vctrl": 0.6,
+  "dc_gain_dB": 81.56071,
+  "fc_MHz": 0.3568142,
+  "pm_deg": 33.5847,
+  "CPB": 40,
+  "RZ": 7.5,
+  "CVR": 3
+ },
+ {
+  "corner": "ff",
+  "vctrl": 0.9,
+  "dc_gain_dB": 82.58032,
+  "fc_MHz": 4.224731,
+  "pm_deg": 68.7186,
+  "CPB": 40,
+  "RZ": 7.5,
+  "CVR": 3
+ },
+ {
+  "corner": "ff",
+  "vctrl": 1.2,
+  "dc_gain_dB": 72.84358,
+  "fc_MHz": 4.50165,
+  "pm_deg": 70.2988,
+  "CPB": 40,
+  "RZ": 7.5,
+  "CVR": 3
+ },
+ {
+  "corner": "tt",
+  "vctrl": 0.6,
+  "dc_gain_dB": 80.83773,
+  "fc_MHz": 0.6010702,
+  "pm_deg": 54.72539999999999,
+  "CPB": 40,
+  "RZ": 10,
+  "CVR": 2
+ },
+ {
+  "corner": "tt",
+  "vctrl": 0.9,
+  "dc_gain_dB": 79.29966,
+  "fc_MHz": 5.086707,
+  "pm_deg": 65.3976,
+  "CPB": 40,
+  "RZ": 10,
+  "CVR": 2
+ },
+ {
+  "corner": "tt",
+  "vctrl": 1.2,
+  "dc_gain_dB": 49.23936,
+  "fc_MHz": 1.598468,
+  "pm_deg": 81.58797,
+  "CPB": 40,
+  "RZ": 10,
+  "CVR": 2
+ },
+ {
+  "corner": "ss",
+  "vctrl": 0.6,
+  "dc_gain_dB": 74.14034,
+  "fc_MHz": 0.5551910999999999,
+  "pm_deg": 53.291399999999996,
+  "CPB": 40,
+  "RZ": 10,
+  "CVR": 2
+ },
+ {
+  "corner": "ss",
+  "vctrl": 0.9,
+  "dc_gain_dB": 60.38021,
+  "fc_MHz": 1.964366,
+  "pm_deg": 77.8467,
+  "CPB": 40,
+  "RZ": 10,
+  "CVR": 2
+ },
+ {
+  "corner": "ss",
+  "vctrl": 1.2,
+  "dc_gain_dB": 41.85547,
+  "fc_MHz": 0.8776356999999999,
+  "pm_deg": 83.47306,
+  "CPB": 40,
+  "RZ": 10,
+  "CVR": 2
+ },
+ {
+  "corner": "ff",
+  "vctrl": 0.6,
+  "dc_gain_dB": 81.6186,
+  "fc_MHz": 0.5057847,
+  "pm_deg": 50.52539999999999,
+  "CPB": 40,
+  "RZ": 10,
+  "CVR": 2
+ },
+ {
+  "corner": "ff",
+  "vctrl": 0.9,
+  "dc_gain_dB": 82.64815,
+  "fc_MHz": 8.010081,
+  "pm_deg": 55.81870000000001,
+  "CPB": 40,
+  "RZ": 10,
+  "CVR": 2
+ },
+ {
+  "corner": "ff",
+  "vctrl": 1.2,
+  "dc_gain_dB": 72.92881,
+  "fc_MHz": 8.288803,
+  "pm_deg": 58.715900000000005,
+  "CPB": 40,
+  "RZ": 10,
+  "CVR": 2
+ },
+ {
+  "corner": "tt",
+  "vctrl": 0.6,
+  "dc_gain_dB": 80.78164,
+  "fc_MHz": 0.44762559999999996,
+  "pm_deg": 47.276399999999995,
+  "CPB": 40,
+  "RZ": 10,
+  "CVR": 3
+ },
+ {
+  "corner": "tt",
+  "vctrl": 0.9,
+  "dc_gain_dB": 79.13827,
+  "fc_MHz": 3.421116,
+  "pm_deg": 70.121,
+  "CPB": 40,
+  "RZ": 10,
+  "CVR": 3
+ },
+ {
+  "corner": "tt",
+  "vctrl": 1.2,
+  "dc_gain_dB": 49.15752,
+  "fc_MHz": 1.085912,
+  "pm_deg": 81.11326,
+  "CPB": 40,
+  "RZ": 10,
+  "CVR": 3
+ },
+ {
+  "corner": "ss",
+  "vctrl": 0.6,
+  "dc_gain_dB": 74.10829,
+  "fc_MHz": 0.4166935,
+  "pm_deg": 45.84309999999999,
+  "CPB": 40,
+  "RZ": 10,
+  "CVR": 3
+ },
+ {
+  "corner": "ss",
+  "vctrl": 0.9,
+  "dc_gain_dB": 60.03136,
+  "fc_MHz": 1.331951,
+  "pm_deg": 77.3096,
+  "CPB": 40,
+  "RZ": 10,
+  "CVR": 3
+ },
+ {
+  "corner": "ss",
+  "vctrl": 1.2,
+  "dc_gain_dB": 41.78647,
+  "fc_MHz": 0.6032630999999999,
+  "pm_deg": 82.82353,
+  "CPB": 40,
+  "RZ": 10,
+  "CVR": 3
+ },
+ {
+  "corner": "ff",
+  "vctrl": 0.6,
+  "dc_gain_dB": 81.55805,
+  "fc_MHz": 0.3828547,
+  "pm_deg": 43.11340000000001,
+  "CPB": 40,
+  "RZ": 10,
+  "CVR": 3
+ },
+ {
+  "corner": "ff",
+  "vctrl": 0.9,
+  "dc_gain_dB": 82.58014,
+  "fc_MHz": 5.443206,
+  "pm_deg": 64.378,
+  "CPB": 40,
+  "RZ": 10,
+  "CVR": 3
+ },
+ {
+  "corner": "ff",
+  "vctrl": 1.2,
+  "dc_gain_dB": 72.84354,
+  "fc_MHz": 5.584515,
+  "pm_deg": 67.0108,
+  "CPB": 40,
+  "RZ": 10,
+  "CVR": 3
+ },
+ {
+  "corner": "tt",
+  "vctrl": 0.6,
+  "dc_gain_dB": 80.83289,
+  "fc_MHz": 0.7907353,
+  "pm_deg": 67.546,
+  "CPB": 40,
+  "RZ": 15,
+  "CVR": 2
+ },
+ {
+  "corner": "tt",
+  "vctrl": 0.9,
+  "dc_gain_dB": 79.2994,
+  "fc_MHz": 6.964747,
+  "pm_deg": 53.9735,
+  "CPB": 40,
+  "RZ": 15,
+  "CVR": 2
+ },
+ {
+  "corner": "tt",
+  "vctrl": 1.2,
+  "dc_gain_dB": 49.23935,
+  "fc_MHz": 1.775345,
+  "pm_deg": 83.32586,
+  "CPB": 40,
+  "RZ": 15,
+  "CVR": 2
+ },
+ {
+  "corner": "ss",
+  "vctrl": 0.6,
+  "dc_gain_dB": 74.1367,
+  "fc_MHz": 0.7189223,
+  "pm_deg": 66.6523,
+  "CPB": 40,
+  "RZ": 15,
+  "CVR": 2
+ },
+ {
+  "corner": "ss",
+  "vctrl": 0.9,
+  "dc_gain_dB": 60.38018,
+  "fc_MHz": 2.352589,
+  "pm_deg": 79.1303,
+  "CPB": 40,
+  "RZ": 15,
+  "CVR": 2
+ },
+ {
+  "corner": "ss",
+  "vctrl": 1.2,
+  "dc_gain_dB": 41.85547,
+  "fc_MHz": 0.9263062,
+  "pm_deg": 85.80028,
+  "CPB": 40,
+  "RZ": 15,
+  "CVR": 2
+ },
+ {
+  "corner": "ff",
+  "vctrl": 0.6,
+  "dc_gain_dB": 81.61328,
+  "fc_MHz": 0.6438724,
+  "pm_deg": 64.5618,
+  "CPB": 40,
+  "RZ": 15,
+  "CVR": 2
+ },
+ {
+  "corner": "ff",
+  "vctrl": 0.9,
+  "dc_gain_dB": 82.64778,
+  "fc_MHz": 10.46265,
+  "pm_deg": 39.295800000000014,
+  "CPB": 40,
+  "RZ": 15,
+  "CVR": 2
+ },
+ {
+  "corner": "ff",
+  "vctrl": 1.2,
+  "dc_gain_dB": 72.92872,
+  "fc_MHz": 10.52263,
+  "pm_deg": 46.339200000000005,
+  "CPB": 40,
+  "RZ": 15,
+  "CVR": 2
+ },
+ {
+  "corner": "tt",
+  "vctrl": 0.6,
+  "dc_gain_dB": 80.7768,
+  "fc_MHz": 0.5551309,
+  "pm_deg": 61.9611,
+  "CPB": 40,
+  "RZ": 15,
+  "CVR": 3
+ },
+ {
+  "corner": "tt",
+  "vctrl": 0.9,
+  "dc_gain_dB": 79.13801,
+  "fc_MHz": 4.770803,
+  "pm_deg": 63.4413,
+  "CPB": 40,
+  "RZ": 15,
+  "CVR": 3
+ },
+ {
+  "corner": "tt",
+  "vctrl": 1.2,
+  "dc_gain_dB": 49.15751,
+  "fc_MHz": 1.191581,
+  "pm_deg": 83.97017,
+  "CPB": 40,
+  "RZ": 15,
+  "CVR": 3
+ },
+ {
+  "corner": "ss",
+  "vctrl": 0.6,
+  "dc_gain_dB": 74.10465,
+  "fc_MHz": 0.5082209,
+  "pm_deg": 60.6293,
+  "CPB": 40,
+  "RZ": 15,
+  "CVR": 3
+ },
+ {
+  "corner": "ss",
+  "vctrl": 0.9,
+  "dc_gain_dB": 60.03133,
+  "fc_MHz": 1.576261,
+  "pm_deg": 80.57107,
+  "CPB": 40,
+  "RZ": 15,
+  "CVR": 3
+ },
+ {
+  "corner": "ss",
+  "vctrl": 1.2,
+  "dc_gain_dB": 41.78646,
+  "fc_MHz": 0.6256615,
+  "pm_deg": 85.61085,
+  "CPB": 40,
+  "RZ": 15,
+  "CVR": 3
+ },
+ {
+  "corner": "ff",
+  "vctrl": 0.6,
+  "dc_gain_dB": 81.55273,
+  "fc_MHz": 0.4591694,
+  "pm_deg": 58.0487,
+  "CPB": 40,
+  "RZ": 15,
+  "CVR": 3
+ },
+ {
+  "corner": "ff",
+  "vctrl": 0.9,
+  "dc_gain_dB": 82.57977,
+  "fc_MHz": 7.41954,
+  "pm_deg": 51.672500000000014,
+  "CPB": 40,
+  "RZ": 15,
+  "CVR": 3
+ },
+ {
+  "corner": "ff",
+  "vctrl": 1.2,
+  "dc_gain_dB": 72.84345,
+  "fc_MHz": 7.267989,
+  "pm_deg": 58.2761,
+  "CPB": 40,
+  "RZ": 15,
+  "CVR": 3
+ },
+ {
+  "corner": "tt",
+  "vctrl": 0.6,
+  "dc_gain_dB": 79.51396,
+  "fc_MHz": 0.4725839,
+  "pm_deg": 52.556,
+  "CPB": 60,
+  "RZ": 7.5,
+  "CVR": 2
+ },
+ {
+  "corner": "tt",
+  "vctrl": 0.9,
+  "dc_gain_dB": 79.29635,
+  "fc_MHz": 3.961409,
+  "pm_deg": 71.2879,
+  "CPB": 60,
+  "RZ": 7.5,
+  "CVR": 2
+ },
+ {
+  "corner": "tt",
+  "vctrl": 1.2,
+  "dc_gain_dB": 49.23934,
+  "fc_MHz": 1.444096,
+  "pm_deg": 81.31193,
+  "CPB": 60,
+  "RZ": 7.5,
+  "CVR": 2
+ },
+ {
+  "corner": "ss",
+  "vctrl": 0.6,
+  "dc_gain_dB": 73.4781,
+  "fc_MHz": 0.4381322,
+  "pm_deg": 51.149,
+  "CPB": 60,
+  "RZ": 7.5,
+  "CVR": 2
+ },
+ {
+  "corner": "ss",
+  "vctrl": 0.9,
+  "dc_gain_dB": 60.38013,
+  "fc_MHz": 1.67902,
+  "pm_deg": 78.0624,
+  "CPB": 60,
+  "RZ": 7.5,
+  "CVR": 2
+ },
+ {
+  "corner": "ss",
+  "vctrl": 1.2,
+  "dc_gain_dB": 41.85546,
+  "fc_MHz": 0.8201758,
+  "pm_deg": 82.66915,
+  "CPB": 60,
+  "RZ": 7.5,
+  "CVR": 2
+ },
+ {
+  "corner": "ff",
+  "vctrl": 0.6,
+  "dc_gain_dB": 79.50038,
+  "fc_MHz": 0.4004149,
+  "pm_deg": 48.296899999999994,
+  "CPB": 60,
+  "RZ": 7.5,
+  "CVR": 2
+ },
+ {
+  "corner": "ff",
+  "vctrl": 0.9,
+  "dc_gain_dB": 82.64143,
+  "fc_MHz": 6.304813,
+  "pm_deg": 65.3492,
+  "CPB": 60,
+  "RZ": 7.5,
+  "CVR": 2
+ },
+ {
+  "corner": "ff",
+  "vctrl": 1.2,
+  "dc_gain_dB": 72.92835,
+  "fc_MHz": 6.731417,
+  "pm_deg": 66.2912,
+  "CPB": 60,
+  "RZ": 7.5,
+  "CVR": 2
+ },
+ {
+  "corner": "tt",
+  "vctrl": 0.6,
+  "dc_gain_dB": 79.45789,
+  "fc_MHz": 0.3560897,
+  "pm_deg": 44.940499999999986,
+  "CPB": 60,
+  "RZ": 7.5,
+  "CVR": 3
+ },
+ {
+  "corner": "tt",
+  "vctrl": 0.9,
+  "dc_gain_dB": 79.13496,
+  "fc_MHz": 2.655601,
+  "pm_deg": 73.609,
+  "CPB": 60,
+  "RZ": 7.5,
+  "CVR": 3
+ },
+ {
+  "corner": "tt",
+  "vctrl": 1.2,
+  "dc_gain_dB": 49.1575,
+  "fc_MHz": 0.9829348,
+  "pm_deg": 80.30139,
+  "CPB": 60,
+  "RZ": 7.5,
+  "CVR": 3
+ },
+ {
+  "corner": "ss",
+  "vctrl": 0.6,
+  "dc_gain_dB": 73.44606,
+  "fc_MHz": 0.3323602,
+  "pm_deg": 43.59469999999999,
+  "CPB": 60,
+  "RZ": 7.5,
+  "CVR": 3
+ },
+ {
+  "corner": "ss",
+  "vctrl": 0.9,
+  "dc_gain_dB": 60.03128,
+  "fc_MHz": 1.142472,
+  "pm_deg": 76.6623,
+  "CPB": 60,
+  "RZ": 7.5,
+  "CVR": 3
+ },
+ {
+  "corner": "ss",
+  "vctrl": 1.2,
+  "dc_gain_dB": 41.78645,
+  "fc_MHz": 0.5659243,
+  "pm_deg": 81.57156,
+  "CPB": 60,
+  "RZ": 7.5,
+  "CVR": 3
+ },
+ {
+  "corner": "ff",
+  "vctrl": 0.6,
+  "dc_gain_dB": 79.43987,
+  "fc_MHz": 0.30622740000000004,
+  "pm_deg": 40.8835,
+  "CPB": 60,
+  "RZ": 7.5,
+  "CVR": 3
+ },
+ {
+  "corner": "ff",
+  "vctrl": 0.9,
+  "dc_gain_dB": 82.57342,
+  "fc_MHz": 4.229597,
+  "pm_deg": 70.9121,
+  "CPB": 60,
+  "RZ": 7.5,
+  "CVR": 3
+ },
+ {
+  "corner": "ff",
+  "vctrl": 1.2,
+  "dc_gain_dB": 72.84308,
+  "fc_MHz": 4.502917,
+  "pm_deg": 72.0707,
+  "CPB": 60,
+  "RZ": 7.5,
+  "CVR": 3
+ },
+ {
+  "corner": "tt",
+  "vctrl": 0.6,
+  "dc_gain_dB": 79.50994,
+  "fc_MHz": 0.5581378,
+  "pm_deg": 63.038399999999996,
+  "CPB": 60,
+  "RZ": 10,
+  "CVR": 2
+ },
+ {
+  "corner": "tt",
+  "vctrl": 0.9,
+  "dc_gain_dB": 79.29607,
+  "fc_MHz": 5.101761,
+  "pm_deg": 66.6365,
+  "CPB": 60,
+  "RZ": 10,
+  "CVR": 2
+ },
+ {
+  "corner": "tt",
+  "vctrl": 1.2,
+  "dc_gain_dB": 49.23932,
+  "fc_MHz": 1.58522,
+  "pm_deg": 83.03241,
+  "CPB": 60,
+  "RZ": 10,
+  "CVR": 2
+ },
+ {
+  "corner": "ss",
+  "vctrl": 0.6,
+  "dc_gain_dB": 73.47459,
+  "fc_MHz": 0.5112812,
+  "pm_deg": 61.747299999999996,
+  "CPB": 60,
+  "RZ": 10,
+  "CVR": 2
+ },
+ {
+  "corner": "ss",
+  "vctrl": 0.9,
+  "dc_gain_dB": 60.3801,
+  "fc_MHz": 1.951205,
+  "pm_deg": 79.7863,
+  "CPB": 60,
+  "RZ": 10,
+  "CVR": 2
+ },
+ {
+  "corner": "ss",
+  "vctrl": 1.2,
+  "dc_gain_dB": 41.85545,
+  "fc_MHz": 0.8626617,
+  "pm_deg": 84.85243,
+  "CPB": 60,
+  "RZ": 10,
+  "CVR": 2
+ },
+ {
+  "corner": "ff",
+  "vctrl": 0.6,
+  "dc_gain_dB": 79.49671,
+  "fc_MHz": 0.4614418,
+  "pm_deg": 59.099599999999995,
+  "CPB": 60,
+  "RZ": 10,
+  "CVR": 2
+ },
+ {
+  "corner": "ff",
+  "vctrl": 0.9,
+  "dc_gain_dB": 82.64102,
+  "fc_MHz": 8.041566,
+  "pm_deg": 56.49679999999999,
+  "CPB": 60,
+  "RZ": 10,
+  "CVR": 2
+ },
+ {
+  "corner": "ff",
+  "vctrl": 1.2,
+  "dc_gain_dB": 72.92825,
+  "fc_MHz": 8.310037,
+  "pm_deg": 59.2907,
+  "CPB": 60,
+  "RZ": 10,
+  "CVR": 2
+ },
+ {
+  "corner": "tt",
+  "vctrl": 0.6,
+  "dc_gain_dB": 79.45388,
+  "fc_MHz": 0.4030115,
+  "pm_deg": 55.799099999999996,
+  "CPB": 60,
+  "RZ": 10,
+  "CVR": 3
+ },
+ {
+  "corner": "tt",
+  "vctrl": 0.9,
+  "dc_gain_dB": 79.13468,
+  "fc_MHz": 3.424731,
+  "pm_deg": 72.0628,
+  "CPB": 60,
+  "RZ": 10,
+  "CVR": 3
+ },
+ {
+  "corner": "tt",
+  "vctrl": 1.2,
+  "dc_gain_dB": 49.15748,
+  "fc_MHz": 1.06759,
+  "pm_deg": 82.99606,
+  "CPB": 60,
+  "RZ": 10,
+  "CVR": 3
+ },
+ {
+  "corner": "ss",
+  "vctrl": 0.6,
+  "dc_gain_dB": 73.44255,
+  "fc_MHz": 0.3721258,
+  "pm_deg": 54.306700000000006,
+  "CPB": 60,
+  "RZ": 10,
+  "CVR": 3
+ },
+ {
+  "corner": "ss",
+  "vctrl": 0.9,
+  "dc_gain_dB": 60.03125,
+  "fc_MHz": 1.311708,
+  "pm_deg": 79.9711,
+  "CPB": 60,
+  "RZ": 10,
+  "CVR": 3
+ },
+ {
+  "corner": "ss",
+  "vctrl": 1.2,
+  "dc_gain_dB": 41.78644,
+  "fc_MHz": 0.586123,
+  "pm_deg": 84.18565,
+  "CPB": 60,
+  "RZ": 10,
+  "CVR": 3
+ },
+ {
+  "corner": "ff",
+  "vctrl": 0.6,
+  "dc_gain_dB": 79.4362,
+  "fc_MHz": 0.33902909999999997,
+  "pm_deg": 51.47149999999999,
+  "CPB": 60,
+  "RZ": 10,
+  "CVR": 3
+ },
+ {
+  "corner": "ff",
+  "vctrl": 0.9,
+  "dc_gain_dB": 82.573,
+  "fc_MHz": 5.462202,
+  "pm_deg": 65.5421,
+  "CPB": 60,
+  "RZ": 10,
+  "CVR": 3
+ },
+ {
+  "corner": "ff",
+  "vctrl": 1.2,
+  "dc_gain_dB": 72.84298,
+  "fc_MHz": 5.595795,
+  "pm_deg": 67.9698,
+  "CPB": 60,
+  "RZ": 10,
+  "CVR": 3
+ },
+ {
+  "corner": "tt",
+  "vctrl": 0.6,
+  "dc_gain_dB": 79.50194,
+  "fc_MHz": 0.7737590999999999,
+  "pm_deg": 73.2772,
+  "CPB": 60,
+  "RZ": 15,
+  "CVR": 2
+ },
+ {
+  "corner": "tt",
+  "vctrl": 0.9,
+  "dc_gain_dB": 79.2955,
+  "fc_MHz": 6.986097,
+  "pm_deg": 54.4204,
+  "CPB": 60,
+  "RZ": 15,
+  "CVR": 2
+ },
+ {
+  "corner": "tt",
+  "vctrl": 1.2,
+  "dc_gain_dB": 49.23929,
+  "fc_MHz": 1.771493,
+  "pm_deg": 84.01185,
+  "CPB": 60,
+  "RZ": 15,
+  "CVR": 2
+ },
+ {
+  "corner": "ss",
+  "vctrl": 0.6,
+  "dc_gain_dB": 73.46758,
+  "fc_MHz": 0.6995428,
+  "pm_deg": 72.7912,
+  "CPB": 60,
+  "RZ": 15,
+  "CVR": 2
+ },
+ {
+  "corner": "ss",
+  "vctrl": 0.9,
+  "dc_gain_dB": 60.38003,
+  "fc_MHz": 2.349651,
+  "pm_deg": 80.02654,
+  "CPB": 60,
+  "RZ": 15,
+  "CVR": 2
+ },
+ {
+  "corner": "ss",
+  "vctrl": 1.2,
+  "dc_gain_dB": 41.85543,
+  "fc_MHz": 0.9209067,
+  "pm_deg": 86.56911,
+  "CPB": 60,
+  "RZ": 15,
+  "CVR": 2
+ },
+ {
+  "corner": "ff",
+  "vctrl": 0.6,
+  "dc_gain_dB": 79.4894,
+  "fc_MHz": 0.6225756,
+  "pm_deg": 71.2189,
+  "CPB": 60,
+  "RZ": 15,
+  "CVR": 2
+ },
+ {
+  "corner": "ff",
+  "vctrl": 0.9,
+  "dc_gain_dB": 82.64019,
+  "fc_MHz": 10.4907,
+  "pm_deg": 39.4915,
+  "CPB": 60,
+  "RZ": 15,
+  "CVR": 2
+ },
+ {
+  "corner": "ff",
+  "vctrl": 1.2,
+  "dc_gain_dB": 72.92806,
+  "fc_MHz": 10.54216,
+  "pm_deg": 46.531800000000004,
+  "CPB": 60,
+  "RZ": 15,
+  "CVR": 2
+ },
+ {
+  "corner": "tt",
+  "vctrl": 0.6,
+  "dc_gain_dB": 79.44587,
+  "fc_MHz": 0.530817,
+  "pm_deg": 69.2039,
+  "CPB": 60,
+  "RZ": 15,
+  "CVR": 3
+ },
+ {
+  "corner": "tt",
+  "vctrl": 0.9,
+  "dc_gain_dB": 79.13411,
+  "fc_MHz": 4.785807,
+  "pm_deg": 64.225,
+  "CPB": 60,
+  "RZ": 15,
+  "CVR": 3
+ },
+ {
+  "corner": "tt",
+  "vctrl": 1.2,
+  "dc_gain_dB": 49.15745,
+  "fc_MHz": 1.185395,
+  "pm_deg": 84.94546,
+  "CPB": 60,
+  "RZ": 15,
+  "CVR": 3
+ },
+ {
+  "corner": "ss",
+  "vctrl": 0.6,
+  "dc_gain_dB": 73.43554,
+  "fc_MHz": 0.4825567,
+  "pm_deg": 68.1789,
+  "CPB": 60,
+  "RZ": 15,
+  "CVR": 3
+ },
+ {
+  "corner": "ss",
+  "vctrl": 0.9,
+  "dc_gain_dB": 60.03118,
+  "fc_MHz": 1.570078,
+  "pm_deg": 81.88378,
+  "CPB": 60,
+  "RZ": 15,
+  "CVR": 3
+ },
+ {
+  "corner": "ss",
+  "vctrl": 1.2,
+  "dc_gain_dB": 41.78643,
+  "fc_MHz": 0.6185595,
+  "pm_deg": 86.56231,
+  "CPB": 60,
+  "RZ": 15,
+  "CVR": 3
+ },
+ {
+  "corner": "ff",
+  "vctrl": 0.6,
+  "dc_gain_dB": 79.42889,
+  "fc_MHz": 0.4321731,
+  "pm_deg": 65.982,
+  "CPB": 60,
+  "RZ": 15,
+  "CVR": 3
+ },
+ {
+  "corner": "ff",
+  "vctrl": 0.9,
+  "dc_gain_dB": 82.57218,
+  "fc_MHz": 7.443656,
+  "pm_deg": 52.07470000000001,
+  "CPB": 60,
+  "RZ": 15,
+  "CVR": 3
+ },
+ {
+  "corner": "ff",
+  "vctrl": 1.2,
+  "dc_gain_dB": 72.84279,
+  "fc_MHz": 7.28304,
+  "pm_deg": 58.643,
+  "CPB": 60,
+  "RZ": 15,
+  "CVR": 3
+ }
+]

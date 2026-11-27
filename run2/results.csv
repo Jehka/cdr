@@ -1,0 +1,25 @@
+case,args,track_us,lock_us,final_locked,unlocks,tb_bits,tb_errors,band,vco_ghz,expect
+tt,"+PROC=1.0",5.435,7.075,1,0,53832,0,0,1.250330,lock, 0 errors
+ss,"+PROC=0.7",4.155,5.796,1,0,57034,0,0,1.250357,lock, 0 errors
+ff,"+PROC=1.4",6.715,8.356,1,0,50632,0,0,1.250278,lock, 0 errors
+tt_plus5pct,"+PROC=1.0 +VCO_PPM=50000",7.995,9.635,1,0,47430,0,0,1.250352,lock, 0 errors
+ss_minus5pct,"+PROC=0.7 +VCO_PPM=-50000",9.275,10.916,1,0,44230,0,0,1.250370,lock, 0 errors
+ff_plus5pct,"+PROC=1.4 +VCO_PPM=50000",5.435,7.075,1,0,53832,0,0,1.250321,lock, 0 errors
+vco_off_2pct,"+VCO_PPM=-20000",4.155,5.796,1,0,57034,0,0,1.250359,lock, 0 errors
+data_off_2pct,"+DATA_PPM=20000",5.435,none,0,0,54310,2206,0,1.252490,no lock
+data_off_m2pct,"+DATA_PPM=-20000",5.435,14.883,0,1,53448,2510,0,1.231990,no lock
+data_off_1p2pct,"+DATA_PPM=-12000",5.435,7.896,0,4,53326,572,0,1.246423,no lock
+data_off_3pct,"+DATA_PPM=30000",5.435,7.072,1,1,54186,4542,0,1.256660,no lock (known limit)
+ppm_p300,"+DATA_PPM=300 +REF_PPM=-300",5.437,7.077,1,0,53830,0,0,1.250355,lock, 0 errors
+ppm_m300,"+DATA_PPM=-300 +REF_PPM=300",5.433,7.075,1,0,53806,0,0,1.249585,lock, 0 errors
+ppm_m5600,"+DATA_PPM=-5600",5.435,7.080,1,0,53516,0,0,1.242998,lock, 0 errors
+sj_0p4,"+SJ_UI=0.4",5.435,7.075,1,0,53832,0,0,1.249974,lock held
+sj_0p4_100k,"+SJ_UI=0.4 +SJ_F=1e5",5.435,7.075,1,0,53832,0,0,1.250317,lock held
+sj_0p5,"+SJ_UI=0.5",5.435,7.075,1,0,53832,0,0,1.249923,lock held
+sj_0p4_ss,"+SJ_UI=0.4 +PROC=0.7",4.155,5.796,1,0,57034,0,0,1.250281,lock held
+sj_0p5_ff,"+SJ_UI=0.5 +PROC=1.4",6.715,8.356,1,0,50632,0,0,1.249814,lock held
+no_loop,"+KP=0 +PUMP=0 +DV_BB=0",5.435,8.300,0,8,53908,334,0,1.252120,errors
+bit_flip,"+FLIP_AT=40000",5.435,7.075,1,0,53832,3,0,1.250330,errors > 0
+gen2_tt,"+GEN2=1 +PROC=1.0",7.995,9.276,1,0,95052,0,4,2.500558,lock, 0 errors
+gen2_ss,"+GEN2=1 +PROC=0.7",4.155,5.436,1,0,114162,0,12,2.500693,lock, 0 errors
+gen2_ff,"+GEN2=1 +PROC=1.4",4.155,5.436,1,0,114164,0,5,2.500474,lock, 0 errors

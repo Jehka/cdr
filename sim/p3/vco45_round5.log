@@ -1,0 +1,227 @@
+{"corner": "tt", "band": 0, "iu_uA": 2, "osc": true, "f_MHz": 243.7, "iq_deg": 270.1, "duty": 45.5, "P_uW": 25.4}
+{"corner": "tt", "band": 0, "iu_uA": 4, "osc": true, "f_MHz": 428.7, "iq_deg": 269.9, "duty": 42.8, "P_uW": 43.8}
+{"corner": "tt", "band": 0, "iu_uA": 6, "osc": true, "f_MHz": 600.5, "iq_deg": 269.9, "duty": 41.4, "P_uW": 61.7}
+{"corner": "tt", "band": 0, "iu_uA": 8, "osc": true, "f_MHz": 763.8, "iq_deg": 270.0, "duty": 40.9, "P_uW": 79.3}
+{"corner": "tt", "band": 0, "iu_uA": 10, "osc": true, "f_MHz": 920.8, "iq_deg": 270.0, "duty": 40.8, "P_uW": 96.4}
+{"corner": "tt", "band": 0, "iu_uA": 12, "osc": true, "f_MHz": 1072.7, "iq_deg": 270.0, "duty": 41.0, "P_uW": 113.3}
+{"corner": "tt", "band": 0, "iu_uA": 14, "osc": true, "f_MHz": 1220.4, "iq_deg": 270.0, "duty": 41.1, "P_uW": 130.0}
+{"corner": "tt", "band": 0, "iu_uA": 16, "osc": true, "f_MHz": 1364.5, "iq_deg": 270.0, "duty": 41.4, "P_uW": 146.4}
+{"corner": "tt", "band": 2, "iu_uA": 2, "osc": true, "f_MHz": 358.5, "iq_deg": 270.0, "duty": 46.2, "P_uW": 32.8}
+{"corner": "tt", "band": 2, "iu_uA": 4, "osc": true, "f_MHz": 627.8, "iq_deg": 270.0, "duty": 43.8, "P_uW": 58.0}
+{"corner": "tt", "band": 2, "iu_uA": 6, "osc": true, "f_MHz": 876.8, "iq_deg": 270.0, "duty": 42.6, "P_uW": 82.6}
+{"corner": "tt", "band": 2, "iu_uA": 8, "osc": true, "f_MHz": 1113.1, "iq_deg": 270.0, "duty": 42.1, "P_uW": 106.5}
+{"corner": "tt", "band": 2, "iu_uA": 10, "osc": true, "f_MHz": 1340.0, "iq_deg": 269.8, "duty": 42.1, "P_uW": 129.8}
+{"corner": "tt", "band": 2, "iu_uA": 12, "osc": true, "f_MHz": 1559.5, "iq_deg": 270.1, "duty": 42.2, "P_uW": 152.7}
+{"corner": "tt", "band": 2, "iu_uA": 14, "osc": true, "f_MHz": 1772.6, "iq_deg": 270.1, "duty": 42.5, "P_uW": 175.0}
+{"corner": "tt", "band": 2, "iu_uA": 16, "osc": true, "f_MHz": 1980.1, "iq_deg": 270.0, "duty": 42.9, "P_uW": 197.1}
+{"corner": "tt", "band": 4, "iu_uA": 2, "osc": true, "f_MHz": 462.5, "iq_deg": 270.1, "duty": 45.5, "P_uW": 39.7}
+{"corner": "tt", "band": 4, "iu_uA": 4, "osc": true, "f_MHz": 808.1, "iq_deg": 270.0, "duty": 43.3, "P_uW": 71.3}
+{"corner": "tt", "band": 4, "iu_uA": 6, "osc": true, "f_MHz": 1127.9, "iq_deg": 269.8, "duty": 42.2, "P_uW": 101.7}
+{"corner": "tt", "band": 4, "iu_uA": 8, "osc": true, "f_MHz": 1431.8, "iq_deg": 269.8, "duty": 42.0, "P_uW": 131.2}
+{"corner": "tt", "band": 4, "iu_uA": 10, "osc": true, "f_MHz": 1724.5, "iq_deg": 269.8, "duty": 42.3, "P_uW": 160.0}
+{"corner": "tt", "band": 4, "iu_uA": 12, "osc": true, "f_MHz": 2007.9, "iq_deg": 270.1, "duty": 42.7, "P_uW": 188.2}
+{"corner": "tt", "band": 4, "iu_uA": 14, "osc": true, "f_MHz": 2283.1, "iq_deg": 270.1, "duty": 43.1, "P_uW": 215.8}
+{"corner": "tt", "band": 4, "iu_uA": 16, "osc": true, "f_MHz": 2550.5, "iq_deg": 270.1, "duty": 43.7, "P_uW": 242.7}
+{"corner": "tt", "band": 6, "iu_uA": 2, "osc": true, "f_MHz": 576.5, "iq_deg": 270.1, "duty": 46.1, "P_uW": 47.0}
+{"corner": "tt", "band": 6, "iu_uA": 4, "osc": true, "f_MHz": 1004.2, "iq_deg": 270.0, "duty": 44.0, "P_uW": 85.2}
+{"corner": "tt", "band": 6, "iu_uA": 6, "osc": true, "f_MHz": 1401.8, "iq_deg": 270.1, "duty": 43.1, "P_uW": 121.9}
+{"corner": "tt", "band": 6, "iu_uA": 8, "osc": true, "f_MHz": 1780.1, "iq_deg": 270.1, "duty": 43.1, "P_uW": 157.4}
+{"corner": "tt", "band": 6, "iu_uA": 10, "osc": true, "f_MHz": 2144.1, "iq_deg": 270.1, "duty": 43.5, "P_uW": 191.9}
+{"corner": "tt", "band": 6, "iu_uA": 12, "osc": true, "f_MHz": 2495.5, "iq_deg": 270.1, "duty": 43.9, "P_uW": 225.6}
+{"corner": "tt", "band": 6, "iu_uA": 14, "osc": true, "f_MHz": 2834.8, "iq_deg": 269.8, "duty": 44.3, "P_uW": 258.4}
+{"corner": "tt", "band": 6, "iu_uA": 16, "osc": true, "f_MHz": 3161.6, "iq_deg": 270.0, "duty": 45.0, "P_uW": 290.2}
+{"corner": "tt", "band": 8, "iu_uA": 2, "osc": true, "f_MHz": 684.6, "iq_deg": 270.1, "duty": 45.9, "P_uW": 53.4}
+{"corner": "tt", "band": 8, "iu_uA": 4, "osc": true, "f_MHz": 1185.6, "iq_deg": 270.0, "duty": 44.1, "P_uW": 97.7}
+{"corner": "tt", "band": 8, "iu_uA": 6, "osc": true, "f_MHz": 1657.5, "iq_deg": 270.1, "duty": 43.3, "P_uW": 140.0}
+{"corner": "tt", "band": 8, "iu_uA": 8, "osc": true, "f_MHz": 2106.9, "iq_deg": 270.1, "duty": 43.5, "P_uW": 180.9}
+{"corner": "tt", "band": 8, "iu_uA": 10, "osc": true, "f_MHz": 2538.2, "iq_deg": 270.1, "duty": 43.9, "P_uW": 220.6}
+{"corner": "tt", "band": 8, "iu_uA": 12, "osc": true, "f_MHz": 2952.4, "iq_deg": 270.1, "duty": 44.5, "P_uW": 259.3}
+{"corner": "tt", "band": 8, "iu_uA": 14, "osc": true, "f_MHz": 3349.3, "iq_deg": 270.1, "duty": 45.0, "P_uW": 296.9}
+{"corner": "tt", "band": 8, "iu_uA": 16, "osc": true, "f_MHz": 3727.6, "iq_deg": 269.9, "duty": 45.5, "P_uW": 333.1}
+{"corner": "tt", "band": 10, "iu_uA": 2, "osc": true, "f_MHz": 807.2, "iq_deg": 269.7, "duty": 46.5, "P_uW": 60.3}
+{"corner": "tt", "band": 10, "iu_uA": 4, "osc": true, "f_MHz": 1387.3, "iq_deg": 270.0, "duty": 44.8, "P_uW": 111.2}
+{"corner": "tt", "band": 10, "iu_uA": 6, "osc": true, "f_MHz": 1940.8, "iq_deg": 270.0, "duty": 44.2, "P_uW": 159.6}
+{"corner": "tt", "band": 10, "iu_uA": 8, "osc": true, "f_MHz": 2465.3, "iq_deg": 270.1, "duty": 44.4, "P_uW": 206.3}
+{"corner": "tt", "band": 10, "iu_uA": 10, "osc": true, "f_MHz": 2964.6, "iq_deg": 270.1, "duty": 45.0, "P_uW": 251.4}
+{"corner": "tt", "band": 10, "iu_uA": 12, "osc": true, "f_MHz": 3439.4, "iq_deg": 270.1, "duty": 45.4, "P_uW": 295.2}
+{"corner": "tt", "band": 10, "iu_uA": 14, "osc": true, "f_MHz": 3888.8, "iq_deg": 270.0, "duty": 46.1, "P_uW": 337.3}
+{"corner": "tt", "band": 10, "iu_uA": 16, "osc": true, "f_MHz": 4311.0, "iq_deg": 269.9, "duty": 46.4, "P_uW": 377.5}
+{"corner": "tt", "band": 12, "iu_uA": 2, "osc": true, "f_MHz": 929.0, "iq_deg": 270.0, "duty": 46.1, "P_uW": 66.7}
+{"corner": "tt", "band": 12, "iu_uA": 4, "osc": true, "f_MHz": 1575.0, "iq_deg": 270.0, "duty": 44.7, "P_uW": 123.4}
+{"corner": "tt", "band": 12, "iu_uA": 6, "osc": true, "f_MHz": 2202.9, "iq_deg": 269.9, "duty": 44.4, "P_uW": 177.3}
+{"corner": "tt", "band": 12, "iu_uA": 8, "osc": true, "f_MHz": 2794.5, "iq_deg": 270.1, "duty": 44.9, "P_uW": 229.1}
+{"corner": "tt", "band": 12, "iu_uA": 10, "osc": true, "f_MHz": 3353.3, "iq_deg": 270.1, "duty": 45.3, "P_uW": 279.1}
+{"corner": "tt", "band": 12, "iu_uA": 12, "osc": true, "f_MHz": 3880.4, "iq_deg": 270.1, "duty": 45.9, "P_uW": 327.5}
+{"corner": "tt", "band": 12, "iu_uA": 14, "osc": true, "f_MHz": 4374.1, "iq_deg": 270.0, "duty": 46.4, "P_uW": 373.8}
+{"corner": "tt", "band": 12, "iu_uA": 16, "osc": true, "f_MHz": 4832.2, "iq_deg": 270.0, "duty": 46.9, "P_uW": 417.6}
+{"corner": "tt", "band": 15, "iu_uA": 2, "osc": true, "f_MHz": 1133.5, "iq_deg": 270.0, "duty": 46.9, "P_uW": 76.9}
+{"corner": "tt", "band": 15, "iu_uA": 4, "osc": true, "f_MHz": 1890.4, "iq_deg": 270.1, "duty": 45.8, "P_uW": 143.8}
+{"corner": "tt", "band": 15, "iu_uA": 6, "osc": true, "f_MHz": 2638.4, "iq_deg": 270.0, "duty": 45.5, "P_uW": 206.7}
+{"corner": "tt", "band": 15, "iu_uA": 8, "osc": true, "f_MHz": 3332.7, "iq_deg": 270.0, "duty": 45.9, "P_uW": 266.9}
+{"corner": "tt", "band": 15, "iu_uA": 10, "osc": true, "f_MHz": 3978.6, "iq_deg": 270.0, "duty": 46.2, "P_uW": 324.8}
+{"corner": "tt", "band": 15, "iu_uA": 12, "osc": true, "f_MHz": 4576.9, "iq_deg": 270.0, "duty": 46.6, "P_uW": 379.9}
+{"corner": "tt", "band": 15, "iu_uA": 14, "osc": true, "f_MHz": 5125.5, "iq_deg": 270.0, "duty": 47.3, "P_uW": 432.0}
+{"corner": "tt", "band": 15, "iu_uA": 16, "osc": true, "f_MHz": 5622.1, "iq_deg": 269.9, "duty": 47.8, "P_uW": 480.3}
+{"corner": "ss", "band": 0, "iu_uA": 2, "osc": false}
+{"corner": "ss", "band": 0, "iu_uA": 4, "osc": true, "f_MHz": 376.6, "iq_deg": 270.0, "duty": 41.4, "P_uW": 35.0}
+{"corner": "ss", "band": 0, "iu_uA": 6, "osc": true, "f_MHz": 523.7, "iq_deg": 269.8, "duty": 41.4, "P_uW": 49.5}
+{"corner": "ss", "band": 0, "iu_uA": 8, "osc": true, "f_MHz": 662.4, "iq_deg": 270.1, "duty": 41.8, "P_uW": 63.6}
+{"corner": "ss", "band": 0, "iu_uA": 10, "osc": true, "f_MHz": 794.9, "iq_deg": 270.1, "duty": 42.3, "P_uW": 77.1}
+{"corner": "ss", "band": 0, "iu_uA": 12, "osc": true, "f_MHz": 921.8, "iq_deg": 270.0, "duty": 42.7, "P_uW": 90.2}
+{"corner": "ss", "band": 0, "iu_uA": 14, "osc": true, "f_MHz": 1043.2, "iq_deg": 269.9, "duty": 43.2, "P_uW": 102.7}
+{"corner": "ss", "band": 0, "iu_uA": 16, "osc": true, "f_MHz": 1158.7, "iq_deg": 270.0, "duty": 43.5, "P_uW": 114.7}
+{"corner": "ss", "band": 2, "iu_uA": 2, "osc": true, "f_MHz": 315.8, "iq_deg": 270.0, "duty": 43.7, "P_uW": 25.8}
+{"corner": "ss", "band": 2, "iu_uA": 4, "osc": true, "f_MHz": 545.5, "iq_deg": 269.7, "duty": 42.3, "P_uW": 46.4}
+{"corner": "ss", "band": 2, "iu_uA": 6, "osc": true, "f_MHz": 754.9, "iq_deg": 270.1, "duty": 42.4, "P_uW": 65.7}
+{"corner": "ss", "band": 2, "iu_uA": 8, "osc": true, "f_MHz": 952.1, "iq_deg": 270.1, "duty": 42.9, "P_uW": 84.2}
+{"corner": "ss", "band": 2, "iu_uA": 10, "osc": true, "f_MHz": 1139.1, "iq_deg": 269.8, "duty": 43.5, "P_uW": 101.7}
+{"corner": "ss", "band": 2, "iu_uA": 12, "osc": true, "f_MHz": 1315.5, "iq_deg": 270.0, "duty": 44.0, "P_uW": 118.2}
+{"corner": "ss", "band": 2, "iu_uA": 14, "osc": true, "f_MHz": 1480.3, "iq_deg": 270.0, "duty": 44.4, "P_uW": 133.7}
+{"corner": "ss", "band": 2, "iu_uA": 16, "osc": true, "f_MHz": 1632.4, "iq_deg": 269.9, "duty": 44.7, "P_uW": 148.1}
+{"corner": "ss", "band": 4, "iu_uA": 2, "osc": true, "f_MHz": 410.1, "iq_deg": 270.1, "duty": 43.5, "P_uW": 31.3}
+{"corner": "ss", "band": 4, "iu_uA": 4, "osc": true, "f_MHz": 700.5, "iq_deg": 270.2, "duty": 42.6, "P_uW": 56.6}
+{"corner": "ss", "band": 4, "iu_uA": 6, "osc": true, "f_MHz": 968.8, "iq_deg": 270.1, "duty": 43.0, "P_uW": 80.3}
+{"corner": "ss", "band": 4, "iu_uA": 8, "osc": true, "f_MHz": 1221.0, "iq_deg": 269.8, "duty": 43.8, "P_uW": 102.8}
+{"corner": "ss", "band": 4, "iu_uA": 10, "osc": true, "f_MHz": 1457.8, "iq_deg": 270.1, "duty": 44.3, "P_uW": 123.8}
+{"corner": "ss", "band": 4, "iu_uA": 12, "osc": true, "f_MHz": 1676.7, "iq_deg": 270.0, "duty": 45.0, "P_uW": 143.1}
+{"corner": "ss", "band": 4, "iu_uA": 14, "osc": true, "f_MHz": 1875.6, "iq_deg": 270.0, "duty": 45.3, "P_uW": 160.8}
+{"corner": "ss", "band": 4, "iu_uA": 16, "osc": true, "f_MHz": 2054.3, "iq_deg": 270.0, "duty": 45.6, "P_uW": 177.1}
+{"corner": "ss", "band": 6, "iu_uA": 2, "osc": true, "f_MHz": 512.8, "iq_deg": 270.2, "duty": 44.0, "P_uW": 36.7}
+{"corner": "ss", "band": 6, "iu_uA": 4, "osc": true, "f_MHz": 863.9, "iq_deg": 270.2, "duty": 43.4, "P_uW": 67.1}
+{"corner": "ss", "band": 6, "iu_uA": 6, "osc": true, "f_MHz": 1193.7, "iq_deg": 270.1, "duty": 44.0, "P_uW": 95.3}
+{"corner": "ss", "band": 6, "iu_uA": 8, "osc": true, "f_MHz": 1500.4, "iq_deg": 270.1, "duty": 44.8, "P_uW": 121.5}
+{"corner": "ss", "band": 6, "iu_uA": 10, "osc": true, "f_MHz": 1781.4, "iq_deg": 270.0, "duty": 45.4, "P_uW": 145.4}
+{"corner": "ss", "band": 6, "iu_uA": 12, "osc": true, "f_MHz": 2033.0, "iq_deg": 269.9, "duty": 45.9, "P_uW": 166.9}
+{"corner": "ss", "band": 6, "iu_uA": 14, "osc": true, "f_MHz": 2254.9, "iq_deg": 270.0, "duty": 46.2, "P_uW": 186.3}
+{"corner": "ss", "band": 6, "iu_uA": 16, "osc": true, "f_MHz": 2449.6, "iq_deg": 270.0, "duty": 46.4, "P_uW": 203.9}
+{"corner": "ss", "band": 8, "iu_uA": 2, "osc": true, "f_MHz": 617.8, "iq_deg": 269.7, "duty": 44.2, "P_uW": 41.2}
+{"corner": "ss", "band": 8, "iu_uA": 4, "osc": true, "f_MHz": 1017.3, "iq_deg": 269.5, "duty": 44.0, "P_uW": 76.6}
+{"corner": "ss", "band": 8, "iu_uA": 6, "osc": true, "f_MHz": 1405.1, "iq_deg": 270.1, "duty": 44.8, "P_uW": 108.8}
+{"corner": "ss", "band": 8, "iu_uA": 8, "osc": true, "f_MHz": 1760.7, "iq_deg": 270.1, "duty": 45.6, "P_uW": 138.3}
+{"corner": "ss", "band": 8, "iu_uA": 10, "osc": true, "f_MHz": 2077.9, "iq_deg": 270.0, "duty": 46.2, "P_uW": 164.8}
+{"corner": "ss", "band": 8, "iu_uA": 12, "osc": true, "f_MHz": 2354.0, "iq_deg": 270.0, "duty": 46.5, "P_uW": 188.1}
+{"corner": "ss", "band": 8, "iu_uA": 14, "osc": true, "f_MHz": 2592.1, "iq_deg": 270.0, "duty": 46.7, "P_uW": 208.9}
+{"corner": "ss", "band": 8, "iu_uA": 16, "osc": true, "f_MHz": 2797.7, "iq_deg": 269.9, "duty": 47.0, "P_uW": 227.5}
+{"corner": "ss", "band": 10, "iu_uA": 2, "osc": true, "f_MHz": 737.5, "iq_deg": 269.9, "duty": 44.9, "P_uW": 45.7}
+{"corner": "ss", "band": 10, "iu_uA": 4, "osc": true, "f_MHz": 1179.6, "iq_deg": 270.2, "duty": 44.8, "P_uW": 86.5}
+{"corner": "ss", "band": 10, "iu_uA": 6, "osc": true, "f_MHz": 1625.0, "iq_deg": 269.7, "duty": 45.7, "P_uW": 122.7}
+{"corner": "ss", "band": 10, "iu_uA": 8, "osc": true, "f_MHz": 2023.2, "iq_deg": 269.8, "duty": 46.4, "P_uW": 155.2}
+{"corner": "ss", "band": 10, "iu_uA": 10, "osc": true, "f_MHz": 2367.2, "iq_deg": 270.0, "duty": 46.9, "P_uW": 183.6}
+{"corner": "ss", "band": 10, "iu_uA": 12, "osc": true, "f_MHz": 2658.8, "iq_deg": 270.0, "duty": 47.2, "P_uW": 208.4}
+{"corner": "ss", "band": 10, "iu_uA": 14, "osc": true, "f_MHz": 2905.7, "iq_deg": 269.7, "duty": 47.4, "P_uW": 230.0}
+{"corner": "ss", "band": 10, "iu_uA": 16, "osc": true, "f_MHz": 3108.5, "iq_deg": 262.4, "duty": 45.5, "P_uW": 249.3}
+{"corner": "ss", "band": 12, "iu_uA": 2, "osc": true, "f_MHz": 866.6, "iq_deg": 269.9, "duty": 45.3, "P_uW": 49.0}
+{"corner": "ss", "band": 12, "iu_uA": 4, "osc": true, "f_MHz": 1330.1, "iq_deg": 270.2, "duty": 45.3, "P_uW": 95.4}
+{"corner": "ss", "band": 12, "iu_uA": 6, "osc": true, "f_MHz": 1826.9, "iq_deg": 270.1, "duty": 46.3, "P_uW": 135.2}
+{"corner": "ss", "band": 12, "iu_uA": 8, "osc": true, "f_MHz": 2260.5, "iq_deg": 270.0, "duty": 46.9, "P_uW": 170.3}
+{"corner": "ss", "band": 12, "iu_uA": 10, "osc": true, "f_MHz": 2625.2, "iq_deg": 269.9, "duty": 47.3, "P_uW": 200.5}
+{"corner": "ss", "band": 12, "iu_uA": 12, "osc": true, "f_MHz": 2928.1, "iq_deg": 269.8, "duty": 47.4, "P_uW": 226.4}
+{"corner": "ss", "band": 12, "iu_uA": 14, "osc": true, "f_MHz": 3174.3, "iq_deg": 262.5, "duty": 45.8, "P_uW": 248.8}
+{"corner": "ss", "band": 12, "iu_uA": 16, "osc": true, "f_MHz": 3240.6, "iq_deg": 246.7, "duty": 40.7, "P_uW": 268.7}
+{"corner": "ss", "band": 15, "iu_uA": 2, "osc": true, "f_MHz": 1068.2, "iq_deg": 269.9, "duty": 46.4, "P_uW": 54.4}
+{"corner": "ss", "band": 15, "iu_uA": 4, "osc": true, "f_MHz": 1570.1, "iq_deg": 270.2, "duty": 46.4, "P_uW": 109.6}
+{"corner": "ss", "band": 15, "iu_uA": 6, "osc": true, "f_MHz": 2136.6, "iq_deg": 270.1, "duty": 47.1, "P_uW": 154.7}
+{"corner": "ss", "band": 15, "iu_uA": 8, "osc": true, "f_MHz": 2609.5, "iq_deg": 269.9, "duty": 47.6, "P_uW": 192.9}
+{"corner": "ss", "band": 15, "iu_uA": 10, "osc": true, "f_MHz": 2992.1, "iq_deg": 269.9, "duty": 47.8, "P_uW": 224.8}
+{"corner": "ss", "band": 15, "iu_uA": 12, "osc": true, "f_MHz": 3268.0, "iq_deg": 257.9, "duty": 44.3, "P_uW": 251.7}
+{"corner": "ss", "band": 15, "iu_uA": 14, "osc": true, "f_MHz": 3345.2, "iq_deg": 242.0, "duty": 39.5, "P_uW": 275.0}
+{"corner": "ss", "band": 15, "iu_uA": 16, "osc": true, "f_MHz": 3440.7, "iq_deg": 235.9, "duty": 37.7, "P_uW": 295.4}
+{"corner": "ff", "band": 0, "iu_uA": 2, "osc": true, "f_MHz": 262.3, "iq_deg": 270.0, "duty": 47.4, "P_uW": 41.1}
+{"corner": "ff", "band": 0, "iu_uA": 4, "osc": true, "f_MHz": 463.4, "iq_deg": 269.9, "duty": 44.9, "P_uW": 60.7}
+{"corner": "ff", "band": 0, "iu_uA": 6, "osc": true, "f_MHz": 652.8, "iq_deg": 269.8, "duty": 43.5, "P_uW": 80.7}
+{"corner": "ff", "band": 0, "iu_uA": 8, "osc": true, "f_MHz": 835.3, "iq_deg": 269.8, "duty": 42.6, "P_uW": 100.8}
+{"corner": "ff", "band": 0, "iu_uA": 10, "osc": true, "f_MHz": 1013.1, "iq_deg": 269.9, "duty": 42.0, "P_uW": 120.8}
+{"corner": "ff", "band": 0, "iu_uA": 12, "osc": true, "f_MHz": 1187.2, "iq_deg": 269.9, "duty": 41.6, "P_uW": 140.7}
+{"corner": "ff", "band": 0, "iu_uA": 14, "osc": true, "f_MHz": 1358.2, "iq_deg": 269.9, "duty": 41.3, "P_uW": 160.6}
+{"corner": "ff", "band": 0, "iu_uA": 16, "osc": true, "f_MHz": 1526.4, "iq_deg": 270.0, "duty": 41.2, "P_uW": 180.4}
+{"corner": "ff", "band": 2, "iu_uA": 2, "osc": true, "f_MHz": 390.1, "iq_deg": 270.0, "duty": 48.7, "P_uW": 48.8}
+{"corner": "ff", "band": 2, "iu_uA": 4, "osc": true, "f_MHz": 686.9, "iq_deg": 270.0, "duty": 46.6, "P_uW": 76.3}
+{"corner": "ff", "band": 2, "iu_uA": 6, "osc": true, "f_MHz": 965.3, "iq_deg": 270.0, "duty": 45.2, "P_uW": 104.4}
+{"corner": "ff", "band": 2, "iu_uA": 8, "osc": true, "f_MHz": 1233.1, "iq_deg": 269.9, "duty": 44.4, "P_uW": 132.3}
+{"corner": "ff", "band": 2, "iu_uA": 10, "osc": true, "f_MHz": 1493.9, "iq_deg": 270.0, "duty": 43.8, "P_uW": 160.1}
+{"corner": "ff", "band": 2, "iu_uA": 12, "osc": true, "f_MHz": 1749.1, "iq_deg": 269.9, "duty": 43.4, "P_uW": 187.6}
+{"corner": "ff", "band": 2, "iu_uA": 14, "osc": true, "f_MHz": 1999.8, "iq_deg": 270.0, "duty": 43.1, "P_uW": 215.0}
+{"corner": "ff", "band": 2, "iu_uA": 16, "osc": true, "f_MHz": 2246.5, "iq_deg": 269.9, "duty": 43.0, "P_uW": 242.2}
+{"corner": "ff", "band": 4, "iu_uA": 2, "osc": true, "f_MHz": 499.5, "iq_deg": 270.1, "duty": 47.8, "P_uW": 56.7}
+{"corner": "ff", "band": 4, "iu_uA": 4, "osc": true, "f_MHz": 879.2, "iq_deg": 270.0, "duty": 45.6, "P_uW": 91.4}
+{"corner": "ff", "band": 4, "iu_uA": 6, "osc": true, "f_MHz": 1235.3, "iq_deg": 269.9, "duty": 44.3, "P_uW": 126.4}
+{"corner": "ff", "band": 4, "iu_uA": 8, "osc": true, "f_MHz": 1579.6, "iq_deg": 270.0, "duty": 43.4, "P_uW": 161.3}
+{"corner": "ff", "band": 4, "iu_uA": 10, "osc": true, "f_MHz": 1916.1, "iq_deg": 270.0, "duty": 43.0, "P_uW": 196.0}
+{"corner": "ff", "band": 4, "iu_uA": 12, "osc": true, "f_MHz": 2246.9, "iq_deg": 269.9, "duty": 42.8, "P_uW": 230.3}
+{"corner": "ff", "band": 4, "iu_uA": 14, "osc": true, "f_MHz": 2572.6, "iq_deg": 270.0, "duty": 42.5, "P_uW": 264.5}
+{"corner": "ff", "band": 4, "iu_uA": 16, "osc": true, "f_MHz": 2893.8, "iq_deg": 270.0, "duty": 42.5, "P_uW": 298.3}
+{"corner": "ff", "band": 6, "iu_uA": 2, "osc": true, "f_MHz": 623.4, "iq_deg": 269.6, "duty": 48.7, "P_uW": 65.2}
+{"corner": "ff", "band": 6, "iu_uA": 4, "osc": true, "f_MHz": 1098.3, "iq_deg": 270.0, "duty": 46.7, "P_uW": 107.3}
+{"corner": "ff", "band": 6, "iu_uA": 6, "osc": true, "f_MHz": 1542.8, "iq_deg": 270.0, "duty": 45.4, "P_uW": 150.1}
+{"corner": "ff", "band": 6, "iu_uA": 8, "osc": true, "f_MHz": 1973.5, "iq_deg": 270.0, "duty": 44.6, "P_uW": 192.6}
+{"corner": "ff", "band": 6, "iu_uA": 10, "osc": true, "f_MHz": 2396.0, "iq_deg": 270.0, "duty": 44.2, "P_uW": 234.7}
+{"corner": "ff", "band": 6, "iu_uA": 12, "osc": true, "f_MHz": 2812.2, "iq_deg": 270.0, "duty": 44.0, "P_uW": 276.4}
+{"corner": "ff", "band": 6, "iu_uA": 14, "osc": true, "f_MHz": 3222.4, "iq_deg": 270.0, "duty": 44.1, "P_uW": 317.8}
+{"corner": "ff", "band": 6, "iu_uA": 16, "osc": true, "f_MHz": 3626.5, "iq_deg": 270.0, "duty": 43.9, "P_uW": 358.8}
+{"corner": "ff", "band": 8, "iu_uA": 2, "osc": true, "f_MHz": 728.7, "iq_deg": 270.1, "duty": 48.5, "P_uW": 72.7}
+{"corner": "ff", "band": 8, "iu_uA": 4, "osc": true, "f_MHz": 1287.5, "iq_deg": 270.0, "duty": 46.5, "P_uW": 121.6}
+{"corner": "ff", "band": 8, "iu_uA": 6, "osc": true, "f_MHz": 1813.4, "iq_deg": 270.0, "duty": 45.2, "P_uW": 171.2}
+{"corner": "ff", "band": 8, "iu_uA": 8, "osc": true, "f_MHz": 2326.8, "iq_deg": 269.9, "duty": 44.6, "P_uW": 220.3}
+{"corner": "ff", "band": 8, "iu_uA": 10, "osc": true, "f_MHz": 2833.0, "iq_deg": 269.9, "duty": 44.2, "P_uW": 269.1}
+{"corner": "ff", "band": 8, "iu_uA": 12, "osc": true, "f_MHz": 3332.5, "iq_deg": 269.9, "duty": 44.0, "P_uW": 317.4}
+{"corner": "ff", "band": 8, "iu_uA": 14, "osc": true, "f_MHz": 3824.2, "iq_deg": 270.0, "duty": 43.9, "P_uW": 365.2}
+{"corner": "ff", "band": 8, "iu_uA": 16, "osc": true, "f_MHz": 4306.5, "iq_deg": 270.0, "duty": 44.2, "P_uW": 412.5}
+{"corner": "ff", "band": 10, "iu_uA": 2, "osc": true, "f_MHz": 854.3, "iq_deg": 270.2, "duty": 49.4, "P_uW": 81.1}
+{"corner": "ff", "band": 10, "iu_uA": 4, "osc": true, "f_MHz": 1511.9, "iq_deg": 270.1, "duty": 47.5, "P_uW": 137.7}
+{"corner": "ff", "band": 10, "iu_uA": 6, "osc": true, "f_MHz": 2135.2, "iq_deg": 270.0, "duty": 46.3, "P_uW": 194.8}
+{"corner": "ff", "band": 10, "iu_uA": 8, "osc": true, "f_MHz": 2744.9, "iq_deg": 270.0, "duty": 45.7, "P_uW": 251.3}
+{"corner": "ff", "band": 10, "iu_uA": 10, "osc": true, "f_MHz": 3345.0, "iq_deg": 269.9, "duty": 45.5, "P_uW": 307.3}
+{"corner": "ff", "band": 10, "iu_uA": 12, "osc": true, "f_MHz": 3934.0, "iq_deg": 269.9, "duty": 45.3, "P_uW": 362.7}
+{"corner": "ff", "band": 10, "iu_uA": 14, "osc": true, "f_MHz": 4509.3, "iq_deg": 270.0, "duty": 45.0, "P_uW": 417.5}
+{"corner": "ff", "band": 10, "iu_uA": 16, "osc": true, "f_MHz": 5068.9, "iq_deg": 270.0, "duty": 45.2, "P_uW": 471.6}
+{"corner": "ff", "band": 12, "iu_uA": 2, "osc": true, "f_MHz": 968.6, "iq_deg": 270.2, "duty": 49.2, "P_uW": 88.8}
+{"corner": "ff", "band": 12, "iu_uA": 4, "osc": true, "f_MHz": 1712.6, "iq_deg": 270.2, "duty": 47.2, "P_uW": 152.2}
+{"corner": "ff", "band": 12, "iu_uA": 6, "osc": true, "f_MHz": 2426.9, "iq_deg": 270.1, "duty": 46.1, "P_uW": 216.0}
+{"corner": "ff", "band": 12, "iu_uA": 8, "osc": true, "f_MHz": 3126.7, "iq_deg": 270.0, "duty": 45.6, "P_uW": 279.2}
+{"corner": "ff", "band": 12, "iu_uA": 10, "osc": true, "f_MHz": 3812.4, "iq_deg": 270.0, "duty": 45.3, "P_uW": 341.6}
+{"corner": "ff", "band": 12, "iu_uA": 12, "osc": true, "f_MHz": 4480.4, "iq_deg": 270.0, "duty": 45.1, "P_uW": 403.3}
+{"corner": "ff", "band": 12, "iu_uA": 14, "osc": true, "f_MHz": 5127.6, "iq_deg": 270.0, "duty": 45.1, "P_uW": 464.3}
+{"corner": "ff", "band": 12, "iu_uA": 16, "osc": true, "f_MHz": 5752.3, "iq_deg": 269.9, "duty": 45.1, "P_uW": 524.4}
+{"corner": "ff", "band": 15, "iu_uA": 2, "osc": true, "f_MHz": 1178.4, "iq_deg": 270.2, "duty": 50.7, "P_uW": 101.4}
+{"corner": "ff", "band": 15, "iu_uA": 4, "osc": true, "f_MHz": 2083.6, "iq_deg": 270.3, "duty": 48.9, "P_uW": 177.0}
+{"corner": "ff", "band": 15, "iu_uA": 6, "osc": true, "f_MHz": 2960.7, "iq_deg": 269.9, "duty": 47.7, "P_uW": 252.4}
+{"corner": "ff", "band": 15, "iu_uA": 8, "osc": true, "f_MHz": 3808.8, "iq_deg": 270.0, "duty": 46.9, "P_uW": 326.7}
+{"corner": "ff", "band": 15, "iu_uA": 10, "osc": true, "f_MHz": 4626.5, "iq_deg": 270.0, "duty": 46.9, "P_uW": 400.1}
+{"corner": "ff", "band": 15, "iu_uA": 12, "osc": true, "f_MHz": 5411.2, "iq_deg": 270.0, "duty": 46.2, "P_uW": 472.5}
+{"corner": "ff", "band": 15, "iu_uA": 14, "osc": true, "f_MHz": 6162.0, "iq_deg": 270.0, "duty": 46.1, "P_uW": 543.8}
+{"corner": "ff", "band": 15, "iu_uA": 16, "osc": true, "f_MHz": 6879.1, "iq_deg": 270.0, "duty": 46.4, "P_uW": 614.0}
+== f (MHz) by band and unit current; * = no clean quadrature, -- = no oscillation ==
+tt   IU(uA):      2       4       6       8      10      12      14      16
+   band  0        244     429     600     764     921    1073    1220    1364 
+   band  2        358     628     877    1113    1340    1560    1773    1980 
+   band  4        462     808    1128    1432    1724    2008    2283    2550 
+   band  6        576    1004    1402    1780    2144    2496    2835    3162 
+   band  8        685    1186    1658    2107    2538    2952    3349    3728 
+   band 10        807    1387    1941    2465    2965    3439    3889    4311 
+   band 12        929    1575    2203    2794    3353    3880    4374    4832 
+   band 15       1134    1890    2638    3333    3979    4577    5126    5622 
+ss   IU(uA):      2       4       6       8      10      12      14      16
+   band  0          --    377     524     662     795     922    1043    1159 
+   band  2        316     546     755     952    1139    1316    1480    1632 
+   band  4        410     700     969    1221    1458    1677    1876    2054 
+   band  6        513     864    1194    1500    1781    2033    2255    2450 
+   band  8        618    1017    1405    1761    2078    2354    2592    2798 
+   band 10        738    1180    1625    2023    2367    2659    2906    3108*
+   band 12        867    1330    1827    2260    2625    2928    3174*   3241*
+   band 15       1068    1570    2137    2610    2992    3268*   3345*   3441*
+ff   IU(uA):      2       4       6       8      10      12      14      16
+   band  0        262     463     653     835    1013    1187    1358    1526 
+   band  2        390     687     965    1233    1494    1749    2000    2246 
+   band  4        500     879    1235    1580    1916    2247    2573    2894 
+   band  6        623    1098    1543    1974    2396    2812    3222    3626 
+   band  8        729    1288    1813    2327    2833    3332    3824    4306 
+   band 10        854    1512    2135    2745    3345    3934    4509    5069 
+   band 12        969    1713    2427    3127    3812    4480    5128    5752 
+   band 15       1178    2084    2961    3809    4626    5411    6162    6879 
+== unit current (uA) needed to hit the target, per band (clean quadrature only) ==
+Gen1 tt:  b0:14.4  b2:9.2  b4:6.8  b6:5.2  b8:4.3  b10:3.5  b12:3.0  b15:2.3
+Gen1 ss:  b0: -  b2:11.3  b4:8.2  b6:6.4  b8:5.2  b10:4.3  b12:3.7  b15:2.7
+Gen1 ff:  b0:12.7  b2:8.1  b4:6.1  b6:4.7  b8:3.9  b10:3.2  b12:2.8  b15:2.2
+Gen2 tt:  b0: -  b2: -  b4:15.6  b6:12.0  b8:9.8  b10:8.1  b12:7.0  b15:5.6
+Gen2 ss:  b0: -  b2: -  b4: -  b6: -  b8:13.2  b10:10.9  b12:9.3  b15:7.5
+Gen2 ff:  b0: -  b2: -  b4:13.6  b6:10.5  b8:8.7  b10:7.2  b12:6.2  b15:4.9

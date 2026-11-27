@@ -1,0 +1,56 @@
+[
+ [
+  {
+   "f_MHz": 3.0,
+   "sj_UI": 0.3,
+   "passed": true,
+   "errors": 0,
+   "unlocks": 2,
+   "locked_end": 0,
+   "phase_err_pp_UI": 0.094218005950097,
+   "phase_err_maxabs_UI": 0.05169442370242905
+  },
+  {
+   "f_MHz": 3.0,
+   "sj_UI": 0.5,
+   "passed": true,
+   "errors": 0,
+   "unlocks": 0,
+   "locked_end": 1,
+   "phase_err_pp_UI": 0.30890349076798884,
+   "phase_err_maxabs_UI": 0.16257799234153936
+  },
+  {
+   "f_MHz": 3.0,
+   "sj_UI": 0.8,
+   "passed": false,
+   "errors": 33,
+   "unlocks": 3,
+   "locked_end": 0,
+   "phase_err_pp_UI": 0.9989679179270752,
+   "phase_err_maxabs_UI": 0.4997613195810118
+  }
+ ],
+ [
+  {
+   "f_MHz": 10.0,
+   "sj_UI": 0.3,
+   "passed": true,
+   "errors": 0,
+   "unlocks": 1,
+   "locked_end": 0,
+   "phase_err_pp_UI": 0.6516346820062608,
+   "phase_err_maxabs_UI": 0.3432964880630607
+  },
+  {
+   "f_MHz": 10.0,
+   "sj_UI": 0.5,
+   "passed": false,
+   "errors": 73,
+   "unlocks": 1,
+   "locked_end": 0,
+   "phase_err_pp_UI": 0.9997504427883541,
+   "phase_err_maxabs_UI": 0.4998887508190819
+  }
+ ]
+]

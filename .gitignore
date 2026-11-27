@@ -1,0 +1,14 @@
+run2/obj_dir/
+run2/*.vvp
+run2/*.vcd
+run2/cdr_log.csv
+run2/slip12.txt
+run2/pairs.txt
+run_vl/
+pdk/
+sim/vco_char/runs/
+sim/an/runs/
+pdk
+sim/*/runs/
+sim/*/__pycache__/
+*.out

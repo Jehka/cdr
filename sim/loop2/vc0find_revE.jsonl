@@ -1,0 +1,12 @@
+{"corner": "ff", "band": 0, "vctrl": 1.04, "f_MHz": 1199.7748396840286}
+{"corner": "ff", "band": 0, "vctrl": 1.08, "f_MHz": 1237.377247193144}
+{"corner": "ff", "band": 5, "vctrl": 0.94, "f_MHz": 2369.0685350499807}
+{"corner": "ff", "band": 5, "vctrl": 0.98, "f_MHz": 2436.3334599892682}
+{"corner": "ss", "band": 0, "vctrl": 0.85, "f_MHz": 1227.9115776488716}
+{"corner": "ss", "band": 0, "vctrl": 0.89, "f_MHz": 1246.5655079796657}
+{"corner": "ss", "band": 12, "vctrl": 0.93, "f_MHz": 2495.8584059600353}
+{"corner": "ss", "band": 12, "vctrl": 0.97, "f_MHz": 2505.230968155742}
+{"corner": "tt", "band": 0, "vctrl": 0.86, "f_MHz": 1222.5720637861768}
+{"corner": "tt", "band": 0, "vctrl": 0.9, "f_MHz": 1250.9505858928883}
+{"corner": "tt", "band": 4, "vctrl": 1.08, "f_MHz": 2425.1446998114275}
+{"corner": "tt", "band": 4, "vctrl": 1.12, "f_MHz": 2469.1423497738106}

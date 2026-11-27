@@ -1,0 +1,188 @@
+{
+ "source": "vco_quadD_sweep.csv",
+ "not_oscillating": [],
+ "corners": {
+  "ss": {
+   "f_min_MHz": 1022,
+   "f_max_MHz": 2610,
+   "bands": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "gaps_after_band": [],
+   "min_overlap_pct": 26.1,
+   "bands_reaching": {
+    "Gen1": [
+     0,
+     1
+    ],
+    "Gen2": [
+     12,
+     13,
+     14,
+     15
+    ]
+   },
+   "kvco_MHz_per_V": {
+    "min": 233,
+    "max": 467
+   },
+   "q_phase_deg": {
+    "min": 269.9,
+    "max": 270.0
+   },
+   "duty_I_pct": {
+    "min": 54.7,
+    "max": 58.9
+   },
+   "operating_point": {
+    "Gen1": {
+     "band": 0,
+     "vctrl": 1.096,
+     "P_uW": 374,
+     "kvco_MHz_per_V": 457
+    },
+    "Gen2": {
+     "band": 14,
+     "vctrl": 0.862,
+     "P_uW": 736,
+     "kvco_MHz_per_V": 241
+    }
+   }
+  },
+  "tt": {
+   "f_min_MHz": 1122,
+   "f_max_MHz": 4141,
+   "bands": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "gaps_after_band": [],
+   "min_overlap_pct": 35.3,
+   "bands_reaching": {
+    "Gen1": [
+     0
+    ],
+    "Gen2": [
+     4,
+     5,
+     6
+    ]
+   },
+   "kvco_MHz_per_V": {
+    "min": 659,
+    "max": 1121
+   },
+   "q_phase_deg": {
+    "min": 269.9,
+    "max": 270.0
+   },
+   "duty_I_pct": {
+    "min": 53.7,
+    "max": 63.3
+   },
+   "operating_point": {
+    "Gen1": {
+     "band": 0,
+     "vctrl": 0.81,
+     "P_uW": 388,
+     "kvco_MHz_per_V": 659
+    },
+    "Gen2": {
+     "band": 5,
+     "vctrl": 0.86,
+     "P_uW": 743,
+     "kvco_MHz_per_V": 1053
+    }
+   }
+  },
+  "ff": {
+   "f_min_MHz": 1154,
+   "f_max_MHz": 5452,
+   "bands": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "gaps_after_band": [],
+   "min_overlap_pct": 35.8,
+   "bands_reaching": {
+    "Gen1": [
+     0
+    ],
+    "Gen2": [
+     3,
+     4,
+     5
+    ]
+   },
+   "kvco_MHz_per_V": {
+    "min": 797,
+    "max": 1941
+   },
+   "q_phase_deg": {
+    "min": 269.9,
+    "max": 270.0
+   },
+   "duty_I_pct": {
+    "min": 56.9,
+    "max": 70.3
+   },
+   "operating_point": {
+    "Gen1": {
+     "band": 0,
+     "vctrl": 0.736,
+     "P_uW": 534,
+     "kvco_MHz_per_V": 797
+    },
+    "Gen2": {
+     "band": 4,
+     "vctrl": 0.836,
+     "P_uW": 830,
+     "kvco_MHz_per_V": 1296
+    }
+   }
+  }
+ }
+}

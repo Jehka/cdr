@@ -1,0 +1,106 @@
+[
+ {
+  "name": "trf_g1tt",
+  "locked_events": [
+   [
+    0.0,
+    "0"
+   ]
+  ],
+  "errors": 8,
+  "bits": 14998,
+  "phase_err_rms_UI": 0.02910080164569927,
+  "phase_err_rms_ps": 11.63682960939689,
+  "phase_err_pp_UI": 0.11296031619531277,
+  "P_total_uW": 471.0237983488051,
+  "P_pump_uW": 74.44039174925213,
+  "corner": "tt",
+  "band": 0,
+  "vc0": 0.862,
+  "gen2": 0,
+  "itrk": 1.25,
+  "r1": 6.25,
+  "c1": 52.0,
+  "c2": 0.1,
+  "iband": 1,
+  "tag": "g1tt"
+ },
+ {
+  "name": "trf_g1ss",
+  "locked_events": [
+   [
+    0.0,
+    "0"
+   ]
+  ],
+  "errors": 5,
+  "bits": 14998,
+  "phase_err_rms_UI": 0.022541652151955933,
+  "phase_err_rms_ps": 9.01395667378024,
+  "phase_err_pp_UI": 0.08446661936613964,
+  "P_total_uW": 502.5855110090998,
+  "P_pump_uW": 83.64607570066306,
+  "corner": "ss",
+  "band": 0,
+  "vc0": 1.103,
+  "gen2": 0,
+  "itrk": 1.25,
+  "r1": 6.25,
+  "c1": 52.0,
+  "c2": 0.1,
+  "iband": 1,
+  "tag": "g1ss"
+ },
+ {
+  "name": "trf_g1ff",
+  "locked_events": [
+   [
+    0.0,
+    "0"
+   ]
+  ],
+  "errors": 12,
+  "bits": 15000,
+  "phase_err_rms_UI": 0.03677507948301179,
+  "phase_err_rms_ps": 14.705620107172566,
+  "phase_err_pp_UI": 0.1401717758490122,
+  "P_total_uW": 564.3383585377636,
+  "P_pump_uW": 64.74770573585997,
+  "corner": "ff",
+  "band": 0,
+  "vc0": 0.807,
+  "gen2": 0,
+  "itrk": 1.25,
+  "r1": 6.25,
+  "c1": 52.0,
+  "c2": 0.1,
+  "iband": 1,
+  "tag": "g1ff"
+ },
+ {
+  "name": "trf_g2tt",
+  "locked_events": [
+   [
+    0.0,
+    "0"
+   ]
+  ],
+  "errors": 9,
+  "bits": 16383,
+  "phase_err_rms_UI": 0.07856554620521385,
+  "phase_err_rms_ps": 15.708396722026164,
+  "phase_err_pp_UI": 0.3124155894274736,
+  "P_total_uW": 945.4047178575463,
+  "P_pump_uW": 185.53588936750705,
+  "corner": "tt",
+  "band": 4,
+  "vc0": 1.111,
+  "gen2": 1,
+  "itrk": 1.25,
+  "r1": 6.25,
+  "c1": 52.0,
+  "c2": 0.1,
+  "iband": 1,
+  "tag": "g2tt"
+ }
+]

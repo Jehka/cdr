@@ -1,0 +1,58 @@
+== converter: unit current IU (uA) into the VCO versus VCTRL ==
+tt 0.50V:5.0  0.55V:5.5  0.60V:6.1  0.65V:6.7  0.70V:7.3  0.75V:7.9  0.80V:8.5  0.85V:9.1  0.90V:9.8  0.95V:10.5  1.00V:11.1  1.05V:11.8  1.10V:12.5  1.15V:13.1  1.20V:13.8  1.25V:14.5
+   vbn (core NMOS diode) at 0.6/1.2 V: 0.515 / 0.582
+ss 0.50V:4.5  0.55V:5.0  0.60V:5.5  0.65V:6.0  0.70V:6.6  0.75V:7.2  0.80V:7.7  0.85V:8.3  0.90V:9.0  0.95V:9.6  1.00V:10.2  1.05V:10.8  1.10V:11.4  1.15V:12.1  1.20V:12.7  1.25V:13.3
+   vbn (core NMOS diode) at 0.6/1.2 V: 0.547 / 0.622
+ff 0.50V:5.6  0.55V:6.1  0.60V:6.7  0.65V:7.4  0.70V:8.0  0.75V:8.7  0.80V:9.4  0.85V:10.1  0.90V:10.8  0.95V:11.5  1.00V:12.2  1.05V:12.9  1.10V:13.7  1.15V:14.4  1.20V:15.1  1.25V:15.8
+   vbn (core NMOS diode) at 0.6/1.2 V: 0.489 / 0.544
+{"corner": "tt", "band": 4, "iu_uA": null, "vctrl": 0.6, "P18_uW": 20.2, "osc": true, "f_MHz": 1116.9, "iq_deg": 270.2, "duty": 39.3, "P_uW": 95.0}
+{"corner": "tt", "band": 4, "iu_uA": null, "vctrl": 0.7, "P18_uW": 24.4, "osc": true, "f_MHz": 1299.0, "iq_deg": 270.2, "duty": 39.9, "P_uW": 111.1}
+{"corner": "tt", "band": 4, "iu_uA": null, "vctrl": 0.8, "P18_uW": 28.7, "osc": true, "f_MHz": 1488.2, "iq_deg": 270.1, "duty": 40.7, "P_uW": 128.0}
+{"corner": "tt", "band": 4, "iu_uA": null, "vctrl": 0.9, "P18_uW": 33.3, "osc": true, "f_MHz": 1680.7, "iq_deg": 270.1, "duty": 41.4, "P_uW": 145.3}
+{"corner": "tt", "band": 4, "iu_uA": null, "vctrl": 1.0, "P18_uW": 37.9, "osc": true, "f_MHz": 1874.6, "iq_deg": 270.1, "duty": 42.1, "P_uW": 162.9}
+{"corner": "tt", "band": 4, "iu_uA": null, "vctrl": 1.1, "P18_uW": 42.6, "osc": true, "f_MHz": 2068.6, "iq_deg": 270.1, "duty": 42.6, "P_uW": 180.6}
+{"corner": "tt", "band": 4, "iu_uA": null, "vctrl": 1.2, "P18_uW": 47.4, "osc": true, "f_MHz": 2261.7, "iq_deg": 270.1, "duty": 43.4, "P_uW": 198.3}
+{"corner": "ss", "band": 4, "iu_uA": null, "vctrl": 0.6, "P18_uW": 17.0, "osc": true, "f_MHz": 912.6, "iq_deg": 270.1, "duty": 43.8, "P_uW": 69.5}
+{"corner": "ss", "band": 4, "iu_uA": null, "vctrl": 0.7, "P18_uW": 20.5, "osc": true, "f_MHz": 1061.6, "iq_deg": 270.1, "duty": 44.5, "P_uW": 81.4}
+{"corner": "ss", "band": 4, "iu_uA": null, "vctrl": 0.8, "P18_uW": 24.2, "osc": true, "f_MHz": 1215.7, "iq_deg": 270.0, "duty": 45.0, "P_uW": 93.6}
+{"corner": "ss", "band": 4, "iu_uA": null, "vctrl": 0.9, "P18_uW": 28.1, "osc": true, "f_MHz": 1369.4, "iq_deg": 270.0, "duty": 45.6, "P_uW": 105.6}
+{"corner": "ss", "band": 4, "iu_uA": null, "vctrl": 1.0, "P18_uW": 32.1, "osc": true, "f_MHz": 1518.8, "iq_deg": 270.0, "duty": 45.9, "P_uW": 117.2}
+{"corner": "ss", "band": 4, "iu_uA": null, "vctrl": 1.1, "P18_uW": 36.1, "osc": true, "f_MHz": 1661.4, "iq_deg": 270.0, "duty": 46.3, "P_uW": 128.3}
+{"corner": "ss", "band": 4, "iu_uA": null, "vctrl": 1.2, "P18_uW": 40.2, "osc": true, "f_MHz": 1795.4, "iq_deg": 270.0, "duty": 46.6, "P_uW": 138.7}
+{"corner": "ff", "band": 4, "iu_uA": null, "vctrl": 0.6, "P18_uW": 23.7, "osc": true, "f_MHz": 1292.1, "iq_deg": 270.2, "duty": 32.6, "P_uW": 131.2}
+{"corner": "ff", "band": 4, "iu_uA": null, "vctrl": 0.7, "P18_uW": 28.5, "osc": true, "f_MHz": 1506.0, "iq_deg": 270.2, "duty": 33.4, "P_uW": 150.4}
+{"corner": "ff", "band": 4, "iu_uA": null, "vctrl": 0.8, "P18_uW": 33.6, "osc": true, "f_MHz": 1728.9, "iq_deg": 269.4, "duty": 34.2, "P_uW": 170.9}
+{"corner": "ff", "band": 4, "iu_uA": null, "vctrl": 0.9, "P18_uW": 38.9, "osc": true, "f_MHz": 1956.4, "iq_deg": 270.2, "duty": 35.0, "P_uW": 192.2}
+{"corner": "ff", "band": 4, "iu_uA": null, "vctrl": 1.0, "P18_uW": 44.3, "osc": true, "f_MHz": 2186.8, "iq_deg": 270.2, "duty": 35.7, "P_uW": 213.9}
+{"corner": "ff", "band": 4, "iu_uA": null, "vctrl": 1.1, "P18_uW": 49.7, "osc": true, "f_MHz": 2418.8, "iq_deg": 270.1, "duty": 36.3, "P_uW": 236.0}
+{"corner": "ff", "band": 4, "iu_uA": null, "vctrl": 1.2, "P18_uW": 55.3, "osc": true, "f_MHz": 2651.6, "iq_deg": 270.1, "duty": 37.0, "P_uW": 258.3}
+{"corner": "tt", "band": 10, "iu_uA": null, "vctrl": 0.6, "P18_uW": 20.2, "osc": true, "f_MHz": 1915.0, "iq_deg": 269.4, "duty": 41.6, "P_uW": 151.7}
+{"corner": "tt", "band": 10, "iu_uA": null, "vctrl": 0.7, "P18_uW": 24.4, "osc": true, "f_MHz": 2230.9, "iq_deg": 269.5, "duty": 42.3, "P_uW": 178.1}
+{"corner": "tt", "band": 10, "iu_uA": null, "vctrl": 0.8, "P18_uW": 28.7, "osc": true, "f_MHz": 2557.7, "iq_deg": 270.1, "duty": 43.1, "P_uW": 205.8}
+{"corner": "tt", "band": 10, "iu_uA": null, "vctrl": 0.9, "P18_uW": 33.3, "osc": true, "f_MHz": 2887.7, "iq_deg": 270.1, "duty": 44.0, "P_uW": 234.1}
+{"corner": "tt", "band": 10, "iu_uA": null, "vctrl": 1.0, "P18_uW": 37.9, "osc": true, "f_MHz": 3216.0, "iq_deg": 269.8, "duty": 44.8, "P_uW": 262.5}
+{"corner": "tt", "band": 10, "iu_uA": null, "vctrl": 1.1, "P18_uW": 42.6, "osc": true, "f_MHz": 3539.2, "iq_deg": 270.1, "duty": 45.5, "P_uW": 290.8}
+{"corner": "tt", "band": 10, "iu_uA": null, "vctrl": 1.2, "P18_uW": 47.4, "osc": true, "f_MHz": 3854.5, "iq_deg": 270.0, "duty": 46.2, "P_uW": 318.7}
+{"corner": "ss", "band": 10, "iu_uA": null, "vctrl": 0.6, "P18_uW": 17.0, "osc": true, "f_MHz": 1534.3, "iq_deg": 269.8, "duty": 46.2, "P_uW": 109.4}
+{"corner": "ss", "band": 10, "iu_uA": null, "vctrl": 0.7, "P18_uW": 20.5, "osc": true, "f_MHz": 1774.5, "iq_deg": 270.0, "duty": 46.9, "P_uW": 127.5}
+{"corner": "ss", "band": 10, "iu_uA": null, "vctrl": 0.8, "P18_uW": 24.2, "osc": true, "f_MHz": 2011.0, "iq_deg": 270.0, "duty": 47.2, "P_uW": 145.4}
+{"corner": "ss", "band": 10, "iu_uA": null, "vctrl": 0.9, "P18_uW": 28.1, "osc": true, "f_MHz": 2233.4, "iq_deg": 270.0, "duty": 47.5, "P_uW": 162.2}
+{"corner": "ss", "band": 10, "iu_uA": null, "vctrl": 1.0, "P18_uW": 32.1, "osc": true, "f_MHz": 2437.4, "iq_deg": 270.0, "duty": 47.8, "P_uW": 177.8}
+{"corner": "ss", "band": 10, "iu_uA": null, "vctrl": 1.1, "P18_uW": 36.1, "osc": true, "f_MHz": 2622.6, "iq_deg": 269.7, "duty": 48.0, "P_uW": 192.2}
+{"corner": "ss", "band": 10, "iu_uA": null, "vctrl": 1.2, "P18_uW": 40.2, "osc": true, "f_MHz": 2788.1, "iq_deg": 265.2, "duty": 46.9, "P_uW": 205.4}
+{"corner": "ff", "band": 10, "iu_uA": null, "vctrl": 0.6, "P18_uW": 23.7, "osc": true, "f_MHz": 2213.2, "iq_deg": 269.3, "duty": 34.6, "P_uW": 203.0}
+{"corner": "ff", "band": 10, "iu_uA": null, "vctrl": 0.7, "P18_uW": 28.5, "osc": true, "f_MHz": 2591.8, "iq_deg": 270.2, "duty": 35.8, "P_uW": 235.7}
+{"corner": "ff", "band": 10, "iu_uA": null, "vctrl": 0.8, "P18_uW": 33.6, "osc": true, "f_MHz": 2989.4, "iq_deg": 270.2, "duty": 36.7, "P_uW": 270.2}
+{"corner": "ff", "band": 10, "iu_uA": null, "vctrl": 0.9, "P18_uW": 38.9, "osc": true, "f_MHz": 3397.4, "iq_deg": 270.2, "duty": 37.7, "P_uW": 305.8}
+{"corner": "ff", "band": 10, "iu_uA": null, "vctrl": 1.0, "P18_uW": 44.3, "osc": true, "f_MHz": 3810.1, "iq_deg": 269.5, "duty": 38.5, "P_uW": 342.0}
+{"corner": "ff", "band": 10, "iu_uA": null, "vctrl": 1.1, "P18_uW": 49.7, "osc": true, "f_MHz": 4223.6, "iq_deg": 269.6, "duty": 39.3, "P_uW": 378.8}
+{"corner": "ff", "band": 10, "iu_uA": null, "vctrl": 1.2, "P18_uW": 55.3, "osc": true, "f_MHz": 4635.0, "iq_deg": 270.1, "duty": 40.0, "P_uW": 415.8}
+== VCO with converter: f (MHz) versus VCTRL; * = no clean quadrature ==
+band 4 (target 1250 MHz)   VCTRL:    0.6     0.7     0.8     0.9       1     1.1     1.2
+   tt                  1117    1299    1488    1681    1875    2069    2262    -> target at VCTRL 0.67 V   KVCO ~1908 MHz/V  converter 33.3 uW
+   ss                   913    1062    1216    1369    1519    1661    1795    -> target at VCTRL 0.82 V   KVCO ~1471 MHz/V  converter 28.1 uW
+   ff                  1292    1506    1729    1956    2187    2419    2652    -> target not reached   KVCO ~2266 MHz/V  converter 38.9 uW
+band 10 (target 2500 MHz)   VCTRL:    0.6     0.7     0.8     0.9       1     1.1     1.2
+   tt                  1915    2231    2558    2888    3216    3539    3854    -> target at VCTRL 0.78 V   KVCO ~3232 MHz/V  converter 33.3 uW
+   ss                  1534    1774    2011    2233    2437    2623    2788    -> target at VCTRL 1.03 V   KVCO ~2090 MHz/V  converter 28.1 uW
+   ff                  2213    2592    2989    3397    3810    4224    4635    -> target at VCTRL 0.68 V   KVCO ~4036 MHz/V  converter 38.9 uW

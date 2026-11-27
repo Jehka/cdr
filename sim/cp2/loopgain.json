@@ -1,0 +1,65 @@
+[
+ {
+  "corner": "tt",
+  "vctrl": 0.6,
+  "dc_gain_dB": 80.83773,
+  "fc_MHz": 0.6010702,
+  "pm_deg": 54.72539999999999
+ },
+ {
+  "corner": "tt",
+  "vctrl": 0.9,
+  "dc_gain_dB": 79.29966,
+  "fc_MHz": 5.086707,
+  "pm_deg": 65.3976
+ },
+ {
+  "corner": "tt",
+  "vctrl": 1.2,
+  "dc_gain_dB": 49.23936,
+  "fc_MHz": 1.598468,
+  "pm_deg": 81.58797
+ },
+ {
+  "corner": "ss",
+  "vctrl": 0.6,
+  "dc_gain_dB": 74.14034,
+  "fc_MHz": 0.5551910999999999,
+  "pm_deg": 53.291399999999996
+ },
+ {
+  "corner": "ss",
+  "vctrl": 0.9,
+  "dc_gain_dB": 60.38021,
+  "fc_MHz": 1.964366,
+  "pm_deg": 77.8467
+ },
+ {
+  "corner": "ss",
+  "vctrl": 1.2,
+  "dc_gain_dB": 41.85547,
+  "fc_MHz": 0.8776356999999999,
+  "pm_deg": 83.47306
+ },
+ {
+  "corner": "ff",
+  "vctrl": 0.6,
+  "dc_gain_dB": 81.6186,
+  "fc_MHz": 0.5057847,
+  "pm_deg": 50.52539999999999
+ },
+ {
+  "corner": "ff",
+  "vctrl": 0.9,
+  "dc_gain_dB": 82.64815,
+  "fc_MHz": 8.010081,
+  "pm_deg": 55.81870000000001
+ },
+ {
+  "corner": "ff",
+  "vctrl": 1.2,
+  "dc_gain_dB": 72.92881,
+  "fc_MHz": 8.288803,
+  "pm_deg": 58.715900000000005
+ }
+]

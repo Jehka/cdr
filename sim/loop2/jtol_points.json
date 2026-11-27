@@ -1,0 +1,332 @@
+[
+ {
+  "f_MHz": 0.3,
+  "sj_UI": 0.3,
+  "passed": true,
+  "errors": 0,
+  "unlocks": 0,
+  "locked_end": 1,
+  "phase_err_pp_UI": 0.04901138547575101,
+  "gen": 1
+ },
+ {
+  "f_MHz": 1.0,
+  "sj_UI": 0.3,
+  "passed": true,
+  "errors": 0,
+  "unlocks": 0,
+  "locked_end": 1,
+  "phase_err_pp_UI": 0.05697566860180814,
+  "gen": 1
+ },
+ {
+  "f_MHz": 0.3,
+  "sj_UI": 0.5,
+  "passed": true,
+  "errors": 0,
+  "unlocks": 0,
+  "locked_end": 1,
+  "phase_err_pp_UI": 0.05177299110800959,
+  "gen": 1
+ },
+ {
+  "f_MHz": 1.0,
+  "sj_UI": 0.5,
+  "passed": true,
+  "errors": 0,
+  "unlocks": 0,
+  "locked_end": 1,
+  "phase_err_pp_UI": 0.06364118919736939,
+  "gen": 1
+ },
+ {
+  "f_MHz": 1.0,
+  "sj_UI": 0.8,
+  "passed": true,
+  "errors": 0,
+  "unlocks": 0,
+  "locked_end": 1,
+  "phase_err_pp_UI": 0.07189073777408339,
+  "gen": 1
+ },
+ {
+  "f_MHz": 0.3,
+  "sj_UI": 0.8,
+  "passed": true,
+  "errors": 0,
+  "unlocks": 0,
+  "locked_end": 1,
+  "phase_err_pp_UI": 0.054928274781559594,
+  "gen": 1
+ },
+ {
+  "f_MHz": 1.0,
+  "sj_UI": 1.2,
+  "passed": true,
+  "errors": 0,
+  "unlocks": 0,
+  "locked_end": 1,
+  "phase_err_pp_UI": 0.12379055418568896,
+  "gen": 1
+ },
+ {
+  "f_MHz": 0.3,
+  "sj_UI": 1.2,
+  "passed": true,
+  "errors": 0,
+  "unlocks": 0,
+  "locked_end": 1,
+  "phase_err_pp_UI": 0.05516435398021713,
+  "gen": 1
+ },
+ {
+  "f_MHz": 1.0,
+  "sj_UI": 2.0,
+  "passed": false,
+  "errors": 69,
+  "unlocks": 0,
+  "locked_end": 1,
+  "phase_err_pp_UI": 0.9994082134508062,
+  "gen": 1
+ },
+ {
+  "f_MHz": 0.3,
+  "sj_UI": 2.0,
+  "passed": true,
+  "errors": 0,
+  "unlocks": 0,
+  "locked_end": 1,
+  "phase_err_pp_UI": 0.061141119644162245,
+  "gen": 1
+ },
+ {
+  "f_MHz": 0.3,
+  "sj_UI": 3.0,
+  "passed": true,
+  "errors": 0,
+  "unlocks": 0,
+  "locked_end": 1,
+  "phase_err_pp_UI": 0.06299730303726392,
+  "gen": 1
+ },
+ {
+  "f_MHz": 10.0,
+  "sj_UI": 0.3,
+  "passed": true,
+  "errors": 0,
+  "unlocks": 1,
+  "locked_end": 0,
+  "phase_err_pp_UI": 0.6516346820062608,
+  "phase_err_maxabs_UI": 0.3432964880630607,
+  "gen": 1
+ },
+ {
+  "f_MHz": 3.0,
+  "sj_UI": 0.3,
+  "passed": true,
+  "errors": 0,
+  "unlocks": 2,
+  "locked_end": 0,
+  "phase_err_pp_UI": 0.094218005950097,
+  "phase_err_maxabs_UI": 0.05169442370242905,
+  "gen": 1
+ },
+ {
+  "f_MHz": 10.0,
+  "sj_UI": 0.5,
+  "passed": false,
+  "errors": 73,
+  "unlocks": 1,
+  "locked_end": 0,
+  "phase_err_pp_UI": 0.9997504427883541,
+  "phase_err_maxabs_UI": 0.4998887508190819,
+  "gen": 1
+ },
+ {
+  "f_MHz": 3.0,
+  "sj_UI": 0.5,
+  "passed": true,
+  "errors": 0,
+  "unlocks": 0,
+  "locked_end": 1,
+  "phase_err_pp_UI": 0.30890349076798884,
+  "phase_err_maxabs_UI": 0.16257799234153936,
+  "gen": 1
+ },
+ {
+  "f_MHz": 3.0,
+  "sj_UI": 0.8,
+  "passed": false,
+  "errors": 33,
+  "unlocks": 3,
+  "locked_end": 0,
+  "phase_err_pp_UI": 0.9989679179270752,
+  "phase_err_maxabs_UI": 0.4997613195810118,
+  "gen": 1
+ },
+ {
+  "f_MHz": 3.0,
+  "sj_UI": 0.3,
+  "passed": true,
+  "errors": 0,
+  "unlocks": 0,
+  "locked_end": 1,
+  "phase_err_pp_UI": 0.08995295468776021,
+  "phase_err_maxabs_UI": 0.050861977637396194,
+  "gen": 2
+ },
+ {
+  "f_MHz": 1.0,
+  "sj_UI": 0.3,
+  "passed": true,
+  "errors": 0,
+  "unlocks": 0,
+  "locked_end": 1,
+  "phase_err_pp_UI": 0.0798754304414615,
+  "phase_err_maxabs_UI": 0.044390560273313895,
+  "gen": 2
+ },
+ {
+  "f_MHz": 3.0,
+  "sj_UI": 0.5,
+  "passed": true,
+  "errors": 0,
+  "unlocks": 0,
+  "locked_end": 1,
+  "phase_err_pp_UI": 0.11049045668914914,
+  "phase_err_maxabs_UI": 0.055693056143354625,
+  "gen": 2
+ },
+ {
+  "f_MHz": 1.0,
+  "sj_UI": 0.5,
+  "passed": true,
+  "errors": 0,
+  "unlocks": 0,
+  "locked_end": 1,
+  "phase_err_pp_UI": 0.08431045436009299,
+  "phase_err_maxabs_UI": 0.047144072770606726,
+  "gen": 2
+ },
+ {
+  "f_MHz": 3.0,
+  "sj_UI": 0.8,
+  "passed": true,
+  "errors": 0,
+  "unlocks": 0,
+  "locked_end": 1,
+  "phase_err_pp_UI": 0.17408750517643057,
+  "phase_err_maxabs_UI": 0.09154073598620016,
+  "gen": 2
+ },
+ {
+  "f_MHz": 1.0,
+  "sj_UI": 0.8,
+  "passed": true,
+  "errors": 0,
+  "unlocks": 0,
+  "locked_end": 1,
+  "phase_err_pp_UI": 0.08574823779053986,
+  "phase_err_maxabs_UI": 0.04754046813468449,
+  "gen": 2
+ },
+ {
+  "f_MHz": 3.0,
+  "sj_UI": 1.2,
+  "passed": false,
+  "errors": 113,
+  "unlocks": 0,
+  "locked_end": 1,
+  "phase_err_pp_UI": 0.999557053684839,
+  "phase_err_maxabs_UI": 0.49984313031018246,
+  "gen": 2
+ },
+ {
+  "f_MHz": 1.0,
+  "sj_UI": 1.2,
+  "passed": true,
+  "errors": 0,
+  "unlocks": 0,
+  "locked_end": 1,
+  "phase_err_pp_UI": 0.09150546867749654,
+  "phase_err_maxabs_UI": 0.04812120723363478,
+  "gen": 2
+ },
+ {
+  "f_MHz": 1.0,
+  "sj_UI": 2.0,
+  "passed": true,
+  "errors": 0,
+  "unlocks": 0,
+  "locked_end": 1,
+  "phase_err_pp_UI": 0.12806921458104625,
+  "phase_err_maxabs_UI": 0.06982551878900267,
+  "gen": 2
+ },
+ {
+  "f_MHz": 10.0,
+  "sj_UI": 0.3,
+  "passed": true,
+  "errors": 0,
+  "unlocks": 1,
+  "locked_end": 0,
+  "phase_err_pp_UI": 0.2941762382979505,
+  "phase_err_maxabs_UI": 0.1578242473769933,
+  "gen": 2
+ },
+ {
+  "f_MHz": 1.0,
+  "sj_UI": 3.0,
+  "passed": true,
+  "errors": 0,
+  "unlocks": 0,
+  "locked_end": 1,
+  "phase_err_pp_UI": 0.16511538640770596,
+  "phase_err_maxabs_UI": 0.09447850732249208,
+  "gen": 2
+ },
+ {
+  "f_MHz": 10.0,
+  "sj_UI": 0.5,
+  "passed": false,
+  "errors": 0,
+  "unlocks": 1,
+  "locked_end": 0,
+  "phase_err_pp_UI": 0.9285806433908874,
+  "phase_err_maxabs_UI": 0.464454259024933,
+  "gen": 2
+ },
+ {
+  "f_MHz": 1.0,
+  "sj_UI": 5.0,
+  "passed": false,
+  "errors": 331,
+  "unlocks": 0,
+  "locked_end": 1,
+  "phase_err_pp_UI": 0.9999290625710273,
+  "phase_err_maxabs_UI": 0.4999933259532554,
+  "gen": 2
+ },
+ {
+  "f_MHz": 30.0,
+  "sj_UI": 0.3,
+  "passed": true,
+  "errors": 0,
+  "unlocks": 1,
+  "locked_end": 0,
+  "phase_err_pp_UI": 0.7397816120064817,
+  "phase_err_maxabs_UI": 0.37366073169687297,
+  "gen": 2
+ },
+ {
+  "f_MHz": 30.0,
+  "sj_UI": 0.5,
+  "passed": false,
+  "errors": 99,
+  "unlocks": 1,
+  "locked_end": 0,
+  "phase_err_pp_UI": 0.9998797504522372,
+  "phase_err_maxabs_UI": 0.49999377748463303,
+  "gen": 2
+ }
+]

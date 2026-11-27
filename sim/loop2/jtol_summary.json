@@ -1,0 +1,42 @@
+{
+ "gen1_0.3MHz": {
+  "pass_max": 3.0,
+  "fail_min": null,
+  "lock_drops": 0
+ },
+ "gen1_1.0MHz": {
+  "pass_max": 1.2,
+  "fail_min": 2.0,
+  "lock_drops": 0
+ },
+ "gen1_10.0MHz": {
+  "pass_max": 0.3,
+  "fail_min": 0.5,
+  "lock_drops": 1
+ },
+ "gen1_3.0MHz": {
+  "pass_max": 0.5,
+  "fail_min": 0.8,
+  "lock_drops": 1
+ },
+ "gen2_3.0MHz": {
+  "pass_max": 0.8,
+  "fail_min": 1.2,
+  "lock_drops": 0
+ },
+ "gen2_1.0MHz": {
+  "pass_max": 3.0,
+  "fail_min": 5.0,
+  "lock_drops": 0
+ },
+ "gen2_10.0MHz": {
+  "pass_max": 0.3,
+  "fail_min": 0.5,
+  "lock_drops": 1
+ },
+ "gen2_30.0MHz": {
+  "pass_max": 0.3,
+  "fail_min": 0.5,
+  "lock_drops": 1
+ }
+}
